@@ -141,12 +141,12 @@ const tools = [
 ];
 const roles = [
   ["Output 1.2 management, decisions, partnerships and co-financing", "GIZ Output 1.2 lead", "KAZA Secretariat; TUI Care Foundation"],
-  ["Pipeline, supplier directory, baselines", "SIGMA", "Lead BSOs"],
-  ["RTFF criteria, protocol and indicators", "GIZ with the TUI Care Foundation", "SIGMA"],
-  ["Platforms (1.2.1) and grant facility (1.2.2)", "Lead state BSOs; grant managers", "GIZ; tourism authorities; district councils"],
-  ["Financing pilots (1.2.3)", "Partner lenders and guarantors", "GIZ (first loss, TA)"],
+  ["Pipeline, supplier directory, baselines", "GIZ", "SIGMA; Lead BSOs"],
+  ["RTFF criteria, protocol and indicators", "GIZ with the TUI Care Foundation", "SIGMA; Consultant"],
+  ["Platforms (1.2.1) and grant facility (1.2.2)", "Lead state BSOs", "Grant managers; GIZ; tourism authorities; district councils"],
+  ["Financing pilots (1.2.3)", "GIZ; Partner lenders and guarantors", "GIZ (first loss, TA)"],
   ["Regional layer and RTFF future", "KAZA Secretariat", "SADC FANR; GIZ"],
-  ["Post-contract reporting and handover support", "Consultant (committed hours)", "GIZ"],
+  ["Post-contract reporting and handover support", "GIZ", "Consultant (committed hours)"],
 ];
 const supportingDocs = [
   ["Change logs for F6-D9 and the F6-D11 deck; figure source files", "Nov 2026", "Version history"],
@@ -217,7 +217,7 @@ const fig7 = page(`<div class="grid" style="grid-template-columns:1fr 1fr;gap:9p
 // Figure 8: roles after handover
 const fig8 = page(`<div class="grid" style="grid-template-columns:300px 24px 210px 24px 1fr;gap:6px 0;align-items:center">
 <div class="small muted"><b>Function</b></div><div></div><div class="small muted"><b>Lead</b></div><div></div><div class="small muted"><b>Support</b></div>
-${roles.map(([f, l, s]) => `<div class="card t" style="font-size:14.5px">${esc(f)}</div><div class="arrow" style="margin:0">➜</div><div>${chip(l, "fill")}</div><div class="arrow" style="margin:0;color:#9AA79E">＋</div><div>${s.split("; ").map((x) => chip(x)).join("")}</div>`).join("")}</div>`);
+${roles.map(([f, l, s]) => `<div class="card t" style="font-size:14.5px">${esc(f)}</div><div class="arrow" style="margin:0">➜</div><div>${l.split("; ").map((x) => chip(x, "fill")).join("")}</div><div class="arrow" style="margin:0;color:#9AA79E">＋</div><div>${s.split("; ").map((x) => chip(x)).join("")}</div>`).join("")}</div>`);
 
 // Figure: indicator sets as layers
 const layerCol = ["#1F3B2C", "#3D5A44", "#C98A2B"];
