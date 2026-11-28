@@ -5,8 +5,8 @@
 const fs = require("fs");
 const path = require("path");
 const { makeKit, buildDoc } = require("./doc_lib");
-const K = makeKit();
-const { P, H1, B, SRC } = K;
+const K = makeKit({ head: "0F2F4F", band: "DCEAF4" });
+const { P, H1, H2, B, SRC, table } = K;
 
 const { esc, tone, pill, chip, split, W, page, makeFigures, BLUES } = require("./fig_lib");
 const { render, figure } = makeFigures(path.join(__dirname, "f6d12_figs"), { recolor: BLUES, captionColor: "0F4C75" });
@@ -269,6 +269,15 @@ async function getChildren() {
     ...figure("fig7", "Four tools still to draft"),
     ...figure("fig8", "Roles after handover (proposed)"),
     SRC("Sources: F6-D9 and its sources; F6-D10; F6-D11; GIZ–consultant close-out discussion; GIZ–ITC technical meeting minutes (27 Oct 2026); WWF KAZA Bankable Nature Solutions engagement minutes (Nov 2026, draft); GIZ–SFC meeting minutes (26 Nov 2026); OKACOM note."),
+    ...(MERGED ? [] : [
+      H2("Sign-off"),
+      P("By signing, the parties confirm that this readiness pack has been handed over and received as the basis for implementing Output 1.2."),
+      ...table(null, ["", "Handed over by (consultant)", "Received by (GIZ)"], [1800, 3973, 3973], [
+        ["Name", "Modesta Nyirenda, MNZ Consult", ""],
+        ["Signature", "", ""],
+        ["Date", "", ""],
+      ], { h: 560 }),
+    ]),
   ];
 }
 async function main() {
