@@ -144,7 +144,7 @@ const roles = [
   ["Pipeline, supplier directory, baselines", "GIZ", "SIGMA; Lead BSOs"],
   ["RTFF criteria, protocol and indicators", "GIZ with the TUI Care Foundation", "SIGMA; Consultant"],
   ["Platforms (1.2.1) and grant facility (1.2.2)", "Lead state BSOs", "Grant managers; GIZ; tourism authorities; district councils"],
-  ["Financing pilots (1.2.3)", "GIZ; Partner lenders and guarantors", "GIZ (first loss, TA)"],
+  ["Financing pilots (1.2.3)", "GIZ; Partner lenders and guarantors", "First loss and TA"],
   ["Regional layer and RTFF future", "KAZA Secretariat", "SADC FANR; GIZ"],
   ["Post-contract reporting and handover support", "GIZ", "Consultant (committed hours)"],
 ];
