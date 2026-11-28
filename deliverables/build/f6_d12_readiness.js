@@ -96,12 +96,12 @@ const days100 = [
   ["Days 31–60", "Decide and open talks", [
     ["31–60", "Oversight Committee decisions recorded; take-away completed with the outcomes and sent to partners", "GIZ; KAZA Secretariat"],
     ["31–60", "Term-sheet talks with ECGC and SMEDCO, FNB Zambia and ZANACO, CEDA, NDB and BOSRIA, NASRIA and DBN, and two anchors per area", "GIZ"],
-    ["31–60", "Commission the readiness diagnostic, supply MOU template, intake baseline and grant manual; agree the shared indicator document", "GIZ; SIGMA"],
+    ["31–60", "Commission the readiness diagnostic, supply MOU template, intake baseline and grant manual; agree the shared indicator document", "GIZ"],
   ]],
   ["Days 61–100", "Prepare season one", [
-    ["61–100", "First platform sessions in PA1 and PA2 (low season), with tourism authorities and district councils invited; supplier directory published", "Lead BSOs; SIGMA"],
+    ["61–100", "First platform sessions in PA1 and PA2 (low season), with tourism authorities and district councils invited; supplier directory published", "Lead BSOs"],
     ["61–100", "Grant-manager procurement launched; competition package and Lot 1 call drafted", "GIZ"],
-    ["61–100", "RTFF referral and co-financing protocol agreed; intake baselines started; commitments log reviewed monthly", "GIZ; TUI; SIGMA"],
+    ["61–100", "RTFF referral and co-financing protocol agreed; intake baselines started; commitments log reviewed monthly", "GIZ; TUI"],
     ["61–100", "Co-learning letter of intent between the RTFF pilot and the KAZA Conservation Trust Fund design, with the TUI Care Foundation", "GIZ; KAZA Secretariat"],
   ]],
 ];
