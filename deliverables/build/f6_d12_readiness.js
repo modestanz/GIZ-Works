@@ -233,11 +233,12 @@ ${groups.length === 1 ? `<div class="r">${esc(groups[0][0])}: ${esc(groups[0][3]
 const FIGS = { fig1, fig2, fig3, fig4a, fig4b, fig5, fig6, figInd, fig7, fig8 };
 
 // ---------------------------------------------------------------- render and assemble
-async function main() {
+const MERGED = process.env.F6D12_MERGED === "1";
+async function getChildren() {
   await render(FIGS);
-  const children = [
+  return [
     H1("1. Purpose and status"),
-    P("This readiness pack hands over the work of the Financial Landscape Analysis workstream on Output 1.2 financial mechanisms for R-NBT MSMEs to GIZ, the KAZA Secretariat, the SADC Secretariat and the officers responsible for implementing Output 1.2. As the terms of reference require, it summarises the **key decisions**, the **partners and contacts**, the **first 100-day actions** and the **outstanding risks**. It is Part 1 of F6-D12; Part 2 is the handover meeting documentation. The workstream’s studies (F1-D4 to F5-D8) were informed by SIGMA’s Macro and Micro Diagnostics and consolidated in F6-D9; Figure 1 shows every deliverable and its status."),
+    P(`This readiness pack hands over the work of the Financial Landscape Analysis workstream on Output 1.2 financial mechanisms for R-NBT MSMEs to GIZ, the KAZA Secretariat, the SADC Secretariat and the officers responsible for implementing Output 1.2. As the terms of reference require, it summarises the **key decisions**, the **partners and contacts**, the **first 100-day actions** and the **outstanding risks**. ${MERGED ? "The handover meeting documentation is in Annexes A–D." : "It is Part 1 of F6-D12; Part 2 is the handover meeting documentation."} The workstream’s studies (F1-D4 to F5-D8) were informed by SIGMA’s Macro and Micro Diagnostics and consolidated in F6-D9; Figure 1 shows every deliverable and its status.`),
     P("Status is as of 27 November 2026. All deliverables have been submitted: the studies (F1-D4, reviewed by the KAZA Secretariat, to F5-D8), the synthesis (F6-D9, with change logs) and the materials for validation (F6-D10 deck and facilitation guide) and for the Oversight Committee (F6-D11 deck, summary pack with decision sheets, and take-away). Implementation depends on validation at the second roundtable, on the Committee’s five decisions and on partner commitments. The consultant remains available after contract closure for reporting and handover, drawing on hours already committed. Figure 2 rates each component: **Ready** (can proceed now), **Partly ready** (design done, key steps outstanding), **Not ready** (depends on a decision or resources not yet in place)."),
     ...figure("fig1", "Financial Landscape Analysis deliverables"),
     ...figure("fig2", "Readiness at a glance"),
@@ -269,6 +270,9 @@ async function main() {
     ...figure("fig8", "Roles after handover (proposed)"),
     SRC("Sources: F6-D9 and its sources; F6-D10; F6-D11; GIZ–consultant close-out discussion; GIZ–ITC technical meeting minutes (27 Oct 2026); WWF KAZA Bankable Nature Solutions engagement minutes (Nov 2026, draft); GIZ–SFC meeting minutes (26 Nov 2026); OKACOM note."),
   ];
+}
+async function main() {
+  const children = await getChildren();
 
   await buildDoc({
     out: process.argv[2],
@@ -285,4 +289,5 @@ async function main() {
     toc: false,
   });
 }
-main().catch((e) => { console.error(e); process.exit(1); });
+module.exports = { getChildren };
+if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

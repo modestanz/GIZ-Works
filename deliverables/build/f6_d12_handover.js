@@ -8,7 +8,10 @@ const { esc, chip, page, makeFigures, BLUES } = require("./fig_lib");
 const K = makeKit({ head: "0F2F4F", band: "DCEAF4" });
 const { P, H1, H2, B, N, table, SRC, field, pageBreak } = K;
 const blank = (n, cols) => Array.from({ length: n }, () => Array(cols).fill(""));
-const { render, figure } = makeFigures(path.join(__dirname, "f6d12h_figs"), { recolor: BLUES, captionColor: "0F4C75" });
+const MERGED = process.env.F6D12_MERGED === "1"; // built as Annexes A–D of the merged F6-D12
+const { render, figure } = makeFigures(path.join(__dirname, MERGED ? "f6d12m_figs" : "f6d12h_figs"), { recolor: BLUES, captionColor: "0F4C75", prefix: MERGED ? "A" : "" });
+const FN = (n) => (MERGED ? "A" + n : String(n));
+const REF = (t) => (MERGED ? t.replace("Readiness Pack §1, §6", "Sections 1 and 6").replace("Readiness Pack §2, §6", "Sections 2 and 6").replace("Readiness Pack §4–6; Sections 5–7 below", "Sections 4–6; Annexes B–D").replace(/Readiness Pack §(\d)/g, "Section $1") : t);
 
 // ---------------------------------------------------------------- content (unchanged from the table version)
 const details = {
@@ -17,7 +20,7 @@ const details = {
   duration: "About two and a half hours",
   chair: "GIZ Output 1.2 lead",
   presenter: "Consultant (MNZ Consult)",
-  prereads: ["F6-D12 Part 1 Readiness Pack", "F6-D11 take-away summary pack and decision sheets", "RTFF indicators", "Output 1.2 Decision Gates"],
+  prereads: [MERGED ? "F6-D12 Readiness Pack (Sections 1–6 of this document)" : "F6-D12 Part 1 Readiness Pack", "F6-D11 take-away summary pack and decision sheets", "RTFF indicators", "Output 1.2 Decision Gates"],
   outputs: ["Signed handover checklist", "minutes", "agreed action log", "documents transferred to the GIZ project folder"],
 };
 // [start, end, item, lead, reference]
@@ -52,7 +55,7 @@ const prep = [
   ["Prepare the GIZ project folder and access rights for the file transfer", "GIZ"],
   ["Bring all documents in the register to final file names and versions", "Consultant"],
   ["Update the readiness ratings if any decision or partner response has arrived", "Consultant"],
-  ["Print the handover checklist (Section 5) for signature", "GIZ"],
+  [`Print the handover checklist (${MERGED ? "Annex B" : "Section 5"}) for signature`, "GIZ"],
 ];
 
 // ---------------------------------------------------------------- figures
@@ -82,7 +85,7 @@ ${agenda.map(([a, b, item, lead, ref]) => {
   return `<div style="text-align:right;padding-top:6px"><div style="font-size:15px;font-weight:700;color:#1F3B2C">${a}</div><div class="small muted">${mins} min</div></div>
 <div style="display:flex;gap:10px;margin-bottom:6px;align-items:stretch">
 <div style="flex:none;width:10px;border-radius:5px;background:${brk ? "#D6DBD4" : "#C98A2B"};min-height:${Math.max(30, mins * PX)}px"></div>
-${brk ? `<div class="small muted" style="align-self:center;font-style:italic">Break</div>` : `<div class="card" style="flex:1;display:flex;gap:10px;align-items:flex-start"><span class="num" style="background:#3D5A44">${m[1]}</span><div style="flex:1"><div class="r" style="margin-top:1px">${esc(m[2])}</div><div style="margin-top:5px">${chip(lead, "fill")}${ref ? ` <span class="small muted">${esc(ref)}</span>` : ""}</div></div></div>`}
+${brk ? `<div class="small muted" style="align-self:center;font-style:italic">Break</div>` : `<div class="card" style="flex:1;display:flex;gap:10px;align-items:flex-start"><span class="num" style="background:#3D5A44">${m[1]}</span><div style="flex:1"><div class="r" style="margin-top:1px">${esc(m[2])}</div><div style="margin-top:5px">${chip(lead, "fill")}${ref ? ` <span class="small muted">${esc(REF(ref))}</span>` : ""}</div></div></div>`}
 </div>`; }).join("")}
 <div style="text-align:right"><div style="font-size:15px;font-weight:700;color:#1F3B2C">2:30</div></div><div class="small muted" style="padding-top:3px">Close</div></div>`, EXTRA);
 
@@ -100,27 +103,27 @@ ${prep.map(([t, o], i) => `<div class="card" style="display:flex;gap:10px;align-
 
 const FIGS = { meeting: figMeeting, agenda: figAgenda, participants: figParticipants, prep: figPrep };
 
-async function main() {
+async function getChildren() {
   await render(FIGS);
-  const children = [
-  H1("1. About the handover meeting"),
-  P("The handover meeting transfers the Output 1.2 work on financial mechanisms for R-NBT MSMEs from the consultant to GIZ, the KAZA Secretariat, the SADC Secretariat and the officers responsible for implementing Output 1.2, as the terms of reference require. It walks through the readiness pack (F6-D12 Part 1), confirms who owns each open item, transfers the documents and closes with a signed handover record. Because the consultancy closes on 30 November 2026 while validation and decisions are still pending, the meeting and any follow-up draw on hours committed under the contract."),
+  return [
+  ...(MERGED ? [H1("Annex A: Handover Meeting", { newPage: true }), H2("A.1 About the handover meeting")] : [H1("1. About the handover meeting")]),
+  P(`The handover meeting transfers the Output 1.2 work on financial mechanisms for R-NBT MSMEs from the consultant to GIZ, the KAZA Secretariat, the SADC Secretariat and the officers responsible for implementing Output 1.2, as the terms of reference require. It walks through the readiness pack (${MERGED ? "Sections 1–6 of this document" : "F6-D12 Part 1"}), confirms who owns each open item, transfers the documents and closes with a signed handover record. Because the consultancy closes on 30 November 2026 while validation and decisions are still pending, the meeting and any follow-up draw on hours committed under the contract.`),
   ...figure("meeting", "Meeting details"),
 
-  H1("2. Agenda"),
-  P("The agenda combines the handover with the joint TUI Care Foundation, GIZ and SIGMA discussion on RTFF selection criteria, pipeline and indicators, which the close-out discussion identified as the most urgent open item. If that discussion is held separately, item 5 becomes a short status report. In Figure 2 the length of each bar shows the time given to each item."),
+  MERGED ? H2("A.2 Agenda") : H1("2. Agenda"),
+  P(`The agenda combines the handover with the joint TUI Care Foundation, GIZ and SIGMA discussion on RTFF selection criteria, pipeline and indicators, which the close-out discussion identified as the most urgent open item. If that discussion is held separately, item 5 becomes a short status report. In Figure ${FN(2)} the length of each bar shows the time given to each item.`),
   ...figure("agenda", "Agenda"),
 
-  H1("3. Participants"),
-  P("Figure 3 shows the proposed participants by organisation and role. Names and attendance are completed when invitations are confirmed."),
+  MERGED ? H2("A.3 Participants") : H1("3. Participants"),
+  P(`Figure ${FN(3)} shows the proposed participants by organisation and role. Names and attendance are completed when invitations are confirmed.`),
   ...figure("participants", "Participant list"),
 
-  H1("4. Before the meeting"),
-  P("Figure 4 lists the tasks to complete before the meeting, with the owner of each; tick each box when done."),
+  MERGED ? H2("A.4 Before the meeting") : H1("4. Before the meeting"),
+  P(`Figure ${FN(4)} lists the tasks to complete before the meeting, with the owner of each; tick each box when done.`),
   ...figure("prep", "Pre-meeting checklist"),
 
   pageBreak(),
-  H1("5. Handover checklist and sign-off"),
+  H1(MERGED ? "Annex B: Handover Checklist and Sign-off" : "5. Handover checklist and sign-off"),
   P("Each item is confirmed in the meeting. ‘Received by’ is the person who takes ownership; comments record any condition or follow-up."),
   ...table("Handover checklist", ["#", "Item handed over", "Handed over (Y/N)", "Received by", "Comments"], [500, 4200, 1100, 1700, 2246], [
     { band: "Deliverables" },
@@ -135,11 +138,11 @@ async function main() {
     ["8", "Consultation records and contact list of institutions consulted (shared under GIZ data rules)", "", "", ""],
     ["9", "Survey and roundtable data used in the reports, where held by the consultant", "", "", ""],
     { band: "Open items and leads" },
-    ["10", "First 100-day actions with owners agreed (Readiness Pack Figure 6)", "", "", ""],
-    ["11", "Key decisions and open questions (Readiness Pack Figure 3) and outstanding risks (Figure 7) with owners agreed", "", "", ""],
+    ["10", `First 100-day actions with owners agreed (${MERGED ? "Figure 6" : "Readiness Pack Figure 6"})`, "", "", ""],
+    ["11", `Key decisions and open questions (${MERGED ? "Figure 3" : "Readiness Pack Figure 3"}) and outstanding risks (Figure 7) with owners agreed`, "", "", ""],
     ["12", "Partners and leads: state BSOs, tourism authorities and district councils; KAZA Conservation Trust Fund and funders active in KAZA; SADC-DFRC, OKACOM, TUI Care Foundation, ITC, WWF KAZA Bankable Nature Solutions, EU Delegation, KAZA Secretariat", "", "", ""],
     ["13", "Template outlines: supply MOU, RTFF referral protocol, grant manual, readiness diagnostic", "", "", ""],
-    ["14", "Action log agreed (Section 7)", "", "", ""],
+    ["14", `Action log agreed (${MERGED ? "Annex D" : "Section 7"})`, "", "", ""],
   ], { h: 420 }),
   pageBreak(),
   H2("Sign-off"),
@@ -150,7 +153,7 @@ async function main() {
     ["Date", "", ""],
   ], { h: 560 }),
 
-  H1("6. Minutes template"),
+  H1(MERGED ? "Annex C: Minutes Template" : "6. Minutes template", { newPage: MERGED }),
   ...table(null, ["Meeting", "Output 1.2 handover meeting"], [2200, 7546], [
     ["Date, time and venue", ""],
     ["Chair", ""],
@@ -171,7 +174,7 @@ async function main() {
   field("Next meeting or follow-up call:", 40),
   field("Minutes approved by (name, date):", 36),
 
-  H1("7. Action log", { newPage: true }),
+  H1(MERGED ? "Annex D: Action Log" : "7. Action log", { newPage: true }),
   P("The log is pre-filled with the actions known at close-out (November 2026). Owners and dates are proposals to be confirmed in the meeting; rows are added for new actions."),
   ...table("Action log", ["No.", "Action", "Owner", "Due", "Status", "Notes"], [500, 3946, 1500, 1100, 1000, 1700], [
     ["1", "Hold the TUI Care Foundation, GIZ and SIGMA meeting on selection criteria and screening, pipeline split and key indicators", "GIZ", "Dec 2026", "Open", "Invitation sent before contract close"],
@@ -199,6 +202,9 @@ async function main() {
   ], { h: 360 }),
   SRC("Status: Open, In progress, Done, Dropped (with reason)."),
   ];
+}
+async function main() {
+  const children = await getChildren();
 
   await buildDoc({
   out: process.argv[2],
@@ -215,4 +221,5 @@ async function main() {
   toc: false,
 });
 }
-main().catch((e) => { console.error(e); process.exit(1); });
+module.exports = { getChildren };
+if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

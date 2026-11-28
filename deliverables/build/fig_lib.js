@@ -31,7 +31,7 @@ const page = (body, extra = "") => `<!doctype html><html><head><meta charset="ut
 
 
 // makeFigures(dir): returns { render(FIGS), figure(name, caption) } with its own figure counter
-function makeFigures(FIGDIR, { recolor = {}, captionColor = "1F5135" } = {}) {
+function makeFigures(FIGDIR, { recolor = {}, captionColor = "1F5135", prefix = "" } = {}) {
   fs.mkdirSync(FIGDIR, { recursive: true });
   let fn = 0;
   const figure = (name, cap) => {
@@ -40,7 +40,7 @@ function makeFigures(FIGDIR, { recolor = {}, captionColor = "1F5135" } = {}) {
     const buf = fs.readFileSync(file);
     const w = buf.readUInt32BE(16), h = buf.readUInt32BE(20), outW = 650;
     return [
-      new Paragraph({ keepNext: true, keepLines: true, spacing: { before: 160, after: 80 }, children: [new TextRun({ text: `Figure ${fn}: `, bold: true, color: captionColor, size: 20 }), new TextRun({ text: cap, italics: true, size: 20 })] }),
+      new Paragraph({ keepNext: true, keepLines: true, spacing: { before: 160, after: 80 }, children: [new TextRun({ text: `Figure ${prefix}${fn}: `, bold: true, color: captionColor, size: 20 }), new TextRun({ text: cap, italics: true, size: 20 })] }),
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160, line: 240, lineRule: LineRuleType.AUTO }, children: [new ImageRun({ type: "png", data: buf, transformation: { width: outW, height: Math.round(outW * h / w) } })] }),
     ];
   };
