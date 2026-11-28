@@ -134,7 +134,7 @@ const indicatorSets = [
     ["Post-pilot roll-out", "S1–S3", "3", "Reach through national channels; concessionality taper; replication in new areas"]]],
 ];
 const tools = [
-  ["Supply MOU", "written orders, payment within 30 days (15 for micro suppliers), notice before termination, optional buyer-deducted repayment."],
+  ["Supply MOU - Tourism MSME", "written orders, payment within 30 days (15 for micro suppliers), notice before termination, optional buyer-deducted repayment."],
   ["RTFF referral and co-financing protocol", "eligibility screen, one-page profile, decision deadline, coded rejection reasons, grant as borrower contribution, seasonal schedule, in-country recovery."],
   ["Grant manual", "lots, eligibility, scoring (market linkage 25%, readiness 20%, R-NBT 20%, inclusion 20%, financing plan 15%), tranches, conversion clause, safeguards."],
   ["Common readiness diagnostic", "intake fields from F6-D9 Annex C, returning a tier (0–3) and a grant-ready, guarantee-ready or loan-ready tag."],
