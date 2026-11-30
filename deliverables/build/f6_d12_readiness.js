@@ -146,7 +146,7 @@ const roles = [
   ["Platforms (1.2.1) and grant facility (1.2.2)", "Lead state BSOs", "Grant managers; GIZ; tourism authorities; district councils"],
   ["Financing pilots (1.2.3)", "GIZ; Partner lenders and guarantors", "First loss and TA"],
   ["Regional layer and RTFF future", "KAZA Secretariat", "SADC FANR; GIZ"],
-  ["Post-contract reporting and handover support", "GIZ", "Consultant (committed hours)"],
+  ["Post-contract reporting and handover support", "GIZ", "Consultant (as available)"],
 ];
 const supportingDocs = [
   ["Change logs for F6-D9 and the F6-D11 deck; figure source files", "Nov 2026", "Version history"],

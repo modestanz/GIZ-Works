@@ -107,7 +107,7 @@ async function getChildren() {
   await render(FIGS);
   return [
   ...(MERGED ? [H1("Annex A: Handover Meeting", { newPage: true }), H2("A.1 About the handover meeting")] : [H1("1. About the handover meeting")]),
-  P(`The handover meeting transfers the Output 1.2 work on financial mechanisms for R-NBT MSMEs from the consultant to GIZ, the KAZA Secretariat, the SADC Secretariat and the officers responsible for implementing Output 1.2, as the terms of reference require. It walks through the readiness pack (${MERGED ? "Sections 1–6 of this document" : "F6-D12 Part 1"}), confirms who owns each open item, transfers the documents and closes with a signed handover record. Because the consultancy closes on 30 November 2026 while validation and decisions are still pending, the meeting and any follow-up draw on hours committed under the contract.`),
+  P(`The handover meeting transfers the Output 1.2 work on financial mechanisms for R-NBT MSMEs from the consultant to GIZ, the KAZA Secretariat, the SADC Secretariat and the officers responsible for implementing Output 1.2, as the terms of reference require. It walks through the readiness pack (${MERGED ? "Sections 1–6 of this document" : "F6-D12 Part 1"}), confirms who owns each open item, transfers the documents and closes with a signed handover record. Because the consultancy closes on 30 November 2026 while validation and decisions are still pending, any follow-up after the meeting is provided by the consultant as available.`),
   ...figure("meeting", "Meeting details"),
 
   MERGED ? H2("A.2 Agenda") : H1("2. Agenda"),
