@@ -48,7 +48,7 @@ const decisions = {
   ],
   open: [
     ["RTFF pilot: include Chobe (Kasane) as a market through which products from Maun–Chobe are channelled", "Proposed", "KAZA Secretariat, with GIZ support", "A proposal, not yet decided; not before the Oversight Committee"],
-    ["Project extension to mid-2029", "Pending", "GIZ; funders", "Outside this assignment; needed to observe a second low season"],
+    ["Project extension to mid-2029", "GIZ internal", "GIZ; funders", "Outside this assignment; needed to observe a second low season"],
     ["TUI Care Foundation minimum entry criteria beyond formal registration", "Open", "TUI Care Foundation", "Risk of a pipeline rejected on first sight"],
     ["Ownership of the key indicators as one shared live document", "Open", "GIZ; TUI Care Foundation", "Outputs separate from impact; youth and gender lens; SIGMA contributes"],
     ["Route of the studies to member states after KAZA Secretariat review", "Open", "KAZA Secretariat", "Member-state comments may come as a second round"],
@@ -65,7 +65,7 @@ const partners = {
   public: [
     ["State BSOs: SMEDCO with ZIDA (ZW); ZDA and CEEC (ZM); LEA with CEDA (BW); NIPDB (NA); INAPEM (AO)", "Lead the platforms; readiness diagnostic and intake data; grant managers; CEDA, CEEC and SMEDCO also lend", "Proposed as lead BSOs (F6-D9 Annex B); roles not yet agreed", "Confirm lead BSO and grant manager per area; explore training of trainers", "GIZ"],
     ["Tourism authorities: ZTA (ZW); BTO (BW)", "Licensing and grading, certification, links to markets", "Named as platform conveners", "Invite to platforms; discuss simpler licensing for micro operators", "GIZ; lead BSOs"],
-    ["District councils: Chobe District Council; Zimbabwe's rural district councils", "Trading licences, market space, outreach to wards and villages", "Not yet engaged on Output 1.2", "Brief on the platforms and local outreach", "Lead BSOs"],
+    ["District councils: Chobe District Council; Livingstone City Council; Zimbabwe's rural district councils", "Trading licences, market space, outreach to wards and villages", "Not yet engaged on Output 1.2", "Brief on the platforms and local outreach", "Lead BSOs"],
   ],
   strategic: [
     ["KAZA Conservation Trust Fund (SFC, KAZA Secretariat, WWF-US)", "Possible home for the RTFF as a programme account under its catalytic nature finance window, after 2028–2029", "Task team since July 2026; GBFF funding expected late 2027; structure early 2028; domicile open (SFC, 26 Nov 2026)", "SFC to propose a working direction and bring the RTFF into task-team talks; letter of intent on joint learning, with the TUI Care Foundation; regular catch-ups", "GIZ; SFC"],
