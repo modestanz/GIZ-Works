@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/user/Downloads/tourism_value_chain_2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAZA Tourism Value Chain — Financing Opportunities</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --page:           #f9f9f7;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border-ring:    rgba(11,11,11,0.10);
+
+    --stage-1: #2a78d6; /* Land & Resource Access — blue */
+    --stage-2: #eb6834; /* Enterprise Establishment & Inputs — orange */
+    --stage-3: #1baf7a; /* Core Service Delivery — aqua */
+    --stage-4: #eda100; /* Ancillary & Community Enterprises — yellow */
+    --stage-5: #e87ba4; /* Marketing, Distribution & Market Access — magenta */
+    --stage-6: #008300; /* Reinvestment & Value Retention — green */
+
+    --band-1: #4a3aa7; /* violet — conservation & water */
+    --band-2: #e34948; /* red — risk mitigation */
+    --band-3: #52514e; /* neutral — institutional coordination */
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--page);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--text-primary);
+  }
+
+  .viz-root {
+    max-width: 1520px;
+    margin: 0 auto;
+    padding: 40px 44px 56px;
+  }
+
+  header.title-block {
+    margin-bottom: 28px;
+  }
+
+  header.title-block h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+
+  header.title-block p.subtitle {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin: 0 0 4px;
+    max-width: 980px;
+    line-height: 1.5;
+  }
+
+  header.title-block p.scope {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin: 10px 0 0;
+  }
+
+  /* ---------- Value chain flow ---------- */
+
+  .chain-section-label {
+    font-size: 12.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin: 0 0 12px;
+  }
+
+  .chain-flow {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: 8px;
+  }
+
+  .stage-wrap {
+    display: flex;
+    align-items: stretch;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .stage-card {
+    background: var(--surface-1);
+    border: 1px solid var(--border-ring);
+    border-radius: 10px;
+    padding: 16px 15px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    box-shadow: 0 1px 2px rgba(11,11,11,0.04);
+  }
+
+  .stage-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    border-radius: 10px 10px 0 0;
+    background: var(--stage-color);
+  }
+
+  .stage-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: var(--stage-color);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .stage-name {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 6px;
+    color: var(--text-primary);
+  }
+
+  .stage-desc {
+    font-size: 11.5px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    margin: 0 0 12px;
+  }
+
+  .fin-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 7px;
+  }
+
+  .fin-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .fin-list li {
+    font-size: 11.5px;
+    line-height: 1.35;
+    color: var(--text-primary);
+    padding-left: 12px;
+    position: relative;
+  }
+
+  .fin-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--stage-color);
+  }
+
+  .fin-list li .tag {
+    display: block;
+    font-size: 9.5px;
+    color: var(--text-muted);
+    margin-top: 1px;
+  }
+
+  .chain-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    flex: 0 0 26px;
+    color: var(--baseline);
+  }
+
+  .chain-arrow svg { width: 16px; height: 16px; }
+
+  /* ---------- Cross-cutting bands ---------- */
+
+  .bands-section {
+    margin-top: 34px;
+  }
+
+  .band {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 18px;
+    align-items: start;
+    background: var(--surface-1);
+    border: 1px solid var(--border-ring);
+    border-left: 5px solid var(--band-color);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+  }
+
+  .band-head {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .band-head .band-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .band-head .band-sub {
+    font-size: 10.5px;
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+
+  .band-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-content: center;
+  }
+
+  .pill {
+    font-size: 11px;
+    line-height: 1.3;
+    color: var(--text-primary);
+    background: var(--page);
+    border: 1px solid var(--gridline);
+    border-radius: 999px;
+    padding: 5px 11px;
+    white-space: nowrap;
+  }
+
+  .pill b { font-weight: 700; }
+
+  footer.note {
+    margin-top: 30px;
+    padding-top: 14px;
+    border-top: 1px solid var(--gridline);
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 1180px) {
+    .chain-flow { flex-wrap: wrap; row-gap: 22px; }
+    .stage-wrap { flex: 1 1 30%; }
+    .chain-arrow { display: none; }
+    .band { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="viz-root" data-palette="#2a78d6,#eb6834,#1baf7a,#eda100,#e87ba4,#008300">
+
+  <header class="title-block">
+    <h1>KAZA Tourism Value Chain — Financing Opportunities</h1>
+    <p class="subtitle">Six stages of the nature-based tourism value chain across the Kavango-Zambezi (KAZA) region, mapped against the financing mechanisms identified through the RNBT financial landscape analysis — from land access through to reinvestment.</p>
+    <p class="scope">Angola · Botswana · Namibia · Zambia · Zimbabwe</p>
+  </header>
+
+  <p class="chain-section-label">Value chain stages &amp; stage-level financing</p>
+
+  <div class="chain-flow">
+
+    <div class="stage-wrap">
+      <div class="stage-card" style="--stage-color:var(--stage-1)">
+        <span class="stage-num">1</span>
+        <h3 class="stage-name">Land &amp; Resource Access</h3>
+        <p class="stage-desc">Concessions, CBNRM land rights, conservancy and community-trust agreements underpinning enterprise siting.</p>
+        <p class="fin-label">Financing opportunities</p>
+        <ul class="fin-list">
+          <li>CBNRM revenue-sharing <span class="tag">CAMPFIRE · conservancies · community trusts</span></li>
+          <li>Wildlife Credits digital PES <span class="tag">Namibia</span></li>
+          <li>Game Products Trust Fund grants <span class="tag">Namibia</span></li>
+          <li>KAZA Conservation Trust Fund <span class="tag">in development</span></li>
+          <li>R-NBT grant facilities <span class="tag">EU / German co-financing</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="chain-arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="stage-card" style="--stage-color:var(--stage-2)">
+        <span class="stage-num">2</span>
+        <h3 class="stage-name">Enterprise Establishment &amp; Inputs</h3>
+        <p class="stage-desc">Infrastructure, equipment, working capital and skills needed to set up or grow a tourism MSME.</p>
+        <p class="fin-label">Financing opportunities</p>
+        <ul class="fin-list">
+          <li>SACCOs / cooperative credit</li>
+          <li>VSLAs, chilimba, mukando <span class="tag">informal revolving funds</span></li>
+          <li>EIB-backed bank credit lines <span class="tag">Stanbic, First Capital, ZICB</span></li>
+          <li>MSME credit guarantee schemes <span class="tag">e.g. ECGC-type collateral substitute</span></li>
+          <li>R-NBT financial mechanism testing <span class="tag">adapted funding instruments</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="chain-arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="stage-card" style="--stage-color:var(--stage-3)">
+        <span class="stage-num">3</span>
+        <h3 class="stage-name">Core Service Delivery</h3>
+        <p class="stage-desc">Accommodation, guiding, transport/mobility and activity operations — the visitor-facing core.</p>
+        <p class="fin-label">Financing opportunities</p>
+        <ul class="fin-list">
+          <li>Guarantee-backed commercial bank loans</li>
+          <li>Asset &amp; business-interruption insurance</li>
+          <li>Parametric / human-wildlife conflict insurance <span class="tag">emerging</span></li>
+          <li>Digital finance &amp; mobile money</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="chain-arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="stage-card" style="--stage-color:var(--stage-4)">
+        <span class="stage-num">4</span>
+        <h3 class="stage-name">Ancillary &amp; Community Enterprises</h3>
+        <p class="stage-desc">Crafts, food &amp; beverage supply, curios and cultural experiences that extend value into the community.</p>
+        <p class="fin-label">Financing opportunities</p>
+        <ul class="fin-list">
+          <li>Informal revolving funds <span class="tag">VSLA / chilimba / mukando</span></li>
+          <li>SACCOs</li>
+          <li>R-NBT skills development <span class="tag">via Business Support Organisations</span></li>
+          <li>Proposed Conservation-Tourism Bridge Facility <span class="tag">concept</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="chain-arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="stage-card" style="--stage-color:var(--stage-5)">
+        <span class="stage-num">5</span>
+        <h3 class="stage-name">Marketing, Distribution &amp; Market Access</h3>
+        <p class="stage-desc">Branding, booking channels and linkages connecting KAZA operators to source markets.</p>
+        <p class="fin-label">Financing opportunities</p>
+        <ul class="fin-list">
+          <li>R-NBT market integration pillar <span class="tag">links to EU tour operators</span></li>
+          <li>ATCMA SADC trade competitiveness programme <span class="tag">EU / UNIDO / ITC</span></li>
+          <li>Digital platforms &amp; OTAs</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- second row: stage 6 reinvestment, shown as a return loop -->
+  <div style="display:flex; align-items:center; gap:10px; margin: 10px 0 4px 0;">
+    <div style="flex:0 0 26px; display:flex; justify-content:center; color:var(--baseline);">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg>
+    </div>
+    <p style="font-size:11px; color:var(--text-muted); margin:0;">value and revenue loop back to the start of the chain</p>
+  </div>
+
+  <div class="chain-flow">
+    <div class="stage-wrap">
+      <div class="stage-card" style="--stage-color:var(--stage-6)">
+        <span class="stage-num">6</span>
+        <h3 class="stage-name">Reinvestment &amp; Value Retention</h3>
+        <p class="stage-desc">Profit and conservation-revenue reinvestment back into enterprises, communities and resource stewardship — where it re-enters the chain at Stage 1.</p>
+        <p class="fin-label">Financing opportunities</p>
+        <ul class="fin-list">
+          <li>CBNRM benefit distribution <span class="tag">currently one-off spending, not revolving</span></li>
+          <li>Community trusts &amp; GPTF grants</li>
+          <li>Proposed revolving conservation-tourism finance model <span class="tag">the identified gap</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="bands-section">
+    <p class="chain-section-label">Cross-cutting layers spanning the whole chain</p>
+
+    <div class="band" style="--band-color:var(--band-1)">
+      <div class="band-head">
+        <span class="band-title">Conservation &amp; Water Governance Layer</span>
+        <span class="band-sub">De-risks and enables enterprises across every stage of the chain</span>
+      </div>
+      <div class="band-pills">
+        <span class="pill"><b>OKACOM</b> — basin water security &amp; Decision Support System</span>
+        <span class="pill"><b>KAZA CBNRM structures</b> — CAMPFIRE, conservancies, GMAs</span>
+        <span class="pill"><b>EU NaturAfrica</b></span>
+        <span class="pill"><b>SWM Programme</b></span>
+        <span class="pill"><b>CBT Programme</b></span>
+      </div>
+    </div>
+
+    <div class="band" style="--band-color:var(--band-2)">
+      <div class="band-head">
+        <span class="band-title">Risk Mitigation Layer</span>
+        <span class="band-sub">Makes lending and investment at every stage viable for financiers</span>
+      </div>
+      <div class="band-pills">
+        <span class="pill"><b>Insurance houses</b> — e.g. ECGC-type credit guarantee &amp; asset cover</span>
+        <span class="pill"><b>EFSD+ guarantees</b> — backing EIB on-lending</span>
+        <span class="pill"><b>MSME credit guarantee schemes</b> — collateral substitution</span>
+      </div>
+    </div>
+
+    <div class="band" style="--band-color:var(--band-3)">
+      <div class="band-head">
+        <span class="band-title">Regional Institutional &amp; Coordination Layer</span>
+        <span class="band-sub">Sets the strategy and mobilises finance across the region</span>
+      </div>
+      <div class="band-pills">
+        <span class="pill"><b>KAZA Secretariat</b></span>
+        <span class="pill"><b>R-NBT</b> — GIZ · Expertise France · AICS</span>
+        <span class="pill"><b>OKACOM</b></span>
+        <span class="pill"><b>Peace Parks Foundation</b></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="note">
+    Synthesized from the RNBT financial landscape analysis research conducted in this engagement (SACCOs, community revolving funds, EU/EIB finance, digital conservation finance, KAZA–OKACOM coordination, and the ECGC interview). Stage groupings and financing mappings are an analytical synthesis for discussion, not an official KAZA or R-NBT publication.
+  </footer>
+
+</div>
+
+
+</body></html>
