@@ -73,7 +73,7 @@ const partners = {
     ["Funders in KAZA (EU, KfW, IKI, GEF, World Bank, AfDB); verifiers (GreenLoop)", "Co-finance one layer each (grants, first loss, counter-guarantees, recapitalisation); verify milestones", "Not yet approached for Output 1.2", "Co-financing for season two; IKI 2027 call for a joint RTFF–CTF concept", "GIZ"],
   ],
   conversations: [
-    ["SADC-DFRC", "Regional resource mobilisation", "Official position awaited", "Follow up; then a concrete proposal", "Consultant, then GIZ"],
+    ["SADC-DFRC", "Regional resource mobilisation", "Official position awaited", "Follow up; then a concrete proposal", "GIZ"],
     ["OKACOM (CORB Fund)", "Complementary layer in shared communities (~40% overlap)", "MoU with KAZA; synergy note prepared", "Discuss with GIZ Transboundary Water Management project", "GIZ"],
     ["ITC Green Value Chain programme (Botswana)", "Grants (about €2 million; some 142 grants of €10,000–35,000) that could de-risk RTFF loans as planned with CEDA and NDB; pipeline referrals; capacity building, including BTO eco-certification", "Technical agreement (27 Oct 2026); grant framework awaiting approval, early 2027", "Meet ITC’s grant office, with the TUI Care Foundation; align indicators for matched grants and loans; share pipelines and work plans; joint statement", "GIZ"],
     ["WWF KAZA Bankable Nature Solutions", "Green pipeline and de-risking capital; wholesale green funding through banks (Namibia, Botswana, a Standard Bank group facility across five states); EU first loss or guarantees", "Engaged (Nov 2026); bank structures in progress", "Follow up the bank structures, pricing and currency; WWF to suggest alternative homes for the RTFF; keep as a sounding board", "GIZ"],
@@ -89,17 +89,17 @@ const days100 = [
     ["1–14", "Follow up SADC-DFRC's position; incorporate KAZA Secretariat feedback into F1-D4", "Consultant"],
   ]],
   ["Days 15–30", "Validate", [
-    ["15–30", "Second roundtable validation (F6-D10); F6-D9 revised with a change log", "GIZ; consultant"],
+    ["15–30", "Confirmation of pilot plan details", "GIZ; TUI Care Foundation"],
     ["15–30", "Prepare the Oversight Committee sitting with the F6-D11 deck, decision sheets and take-away", "GIZ; KAZA Secretariat"],
     ["15–30", "Discuss OKACOM overlap with the GIZ Transboundary Water Management project; confirm ITC's Maun coverage", "GIZ"],
   ]],
   ["Days 31–60", "Decide and open talks", [
     ["31–60", "Oversight Committee decisions recorded; take-away completed with the outcomes and sent to partners", "GIZ; KAZA Secretariat"],
-    ["31–60", "Term-sheet talks with ECGC and SMEDCO, FNB Zambia and ZANACO, CEDA, NDB and BOSRIA, NASRIA and DBN, and two anchors per area", "GIZ"],
+    ["31–60", "Selection criteria, term sheets and social contracts development underway", "GIZ; TUI Care Foundation"],
     ["31–60", "Commission the readiness diagnostic, supply MOU template, intake baseline and grant manual; agree the shared indicator document", "GIZ"],
   ]],
   ["Days 61–100", "Prepare season one", [
-    ["61–100", "First platform sessions in PA1 and PA2 (low season), with tourism authorities and district councils invited; supplier directory published", "Lead BSOs"],
+    ["61–100", "First platform sessions in PA1 and PA2 (low season), with tourism authorities and district councils invited; supplier directory published", "Lead Partner BSOs; GIZ"],
     ["61–100", "Grant-manager procurement launched; competition package and Lot 1 call drafted", "GIZ"],
     ["61–100", "RTFF referral and co-financing protocol agreed; intake baselines started; commitments log reviewed monthly", "GIZ; TUI"],
     ["61–100", "Co-learning letter of intent between the RTFF pilot and the KAZA Conservation Trust Fund design, with the TUI Care Foundation", "GIZ; KAZA Secretariat"],
