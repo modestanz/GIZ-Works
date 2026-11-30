@@ -27,3 +27,17 @@ python3 v5/build_v5.py V4.docx V5.docx pages.json
 ```
 
 Run the commands from inside `v5/` or set `PYTHONPATH=v5` so that `content.py` is found.
+
+## Tourism MSME Financial Barriers and Opportunities Report
+
+`barriers/KAZA_MSME_Financial_Barriers_and_Opportunities_Report.docx` (with a `.pdf` copy) was brought in from branch `claude/zen-maxwell-uonjva` (last updated 22 October 2026). It is the Word version of a living Claude Doc: https://claude.ai/code/artifact/5f53edc0-bfca-42f6-8f54-3de8ce96dcc3
+
+It covers gender- and age-disaggregated barriers, lender risk views, informal and community-based finance, alternative collateral, seasonal debt products, supply chain finance, matching contributions and the design of the grant facility. `barriers/annex/KAZA_Stakeholder_Contact_Database.csv` holds Annex A (69 institutions; named contacts not included).
+
+To rebuild it after the doc changes, export the doc to `.docx`, then run:
+
+```bash
+python3 barriers/build_barriers_word.py export.docx stage1.docx
+python3 src/update_toc.py "$PWD/stage1.docx" "$PWD/pass1.docx"
+python3 src/update_toc.py "$PWD/pass1.docx" "$PWD/barriers/KAZA_MSME_Financial_Barriers_and_Opportunities_Report.docx"
+```
