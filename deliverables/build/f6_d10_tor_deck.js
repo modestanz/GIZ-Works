@@ -579,7 +579,7 @@ rp.forEach(([a, b], i) => {
 box(s, { x: 7.45, y: 5.6, w: 5.05, h: 1.0, fill: C.background1, line: HEX.line, text: "Handover meeting with GIZ, the KAZA Secretariat, the SADC Secretariat and the officers implementing Output 1.2", size: 13, color: C.text2, bold: true });
 s.addNotes(
 `Next steps: F6-D11 and F6-D12 (3 minutes).
-- After validation, the synthesis goes to the Oversight Committee in an integrated presentation with the Macro and Micro Diagnostics and Roundtables (F6-D11), to support decisions on implementation and resources. Five decisions are proposed. Two items are not among them: the RTFF route in Botswana, where the Chobe–Maun corridor has already been decided; and the project extension to mid-2029, a decision for GIZ and the funders outside this assignment:
+- After validation, the synthesis goes to the Oversight Committee in an integrated presentation with the Macro and Micro Diagnostics and Roundtables (F6-D11), to support decisions on implementation and resources. Five decisions are proposed. Two items are not among them: the proposal to include Chobe (Kasane) in the RTFF pilot as a market through which products from Maun–Chobe are channelled, which the KAZA Secretariat decides with GIZ support; and the project extension to mid-2029, a GIZ internal matter outside this assignment:
   1. confirm the intervention areas for Output 1.2 (PA1 and PA2 as delivery cores; the Zambezi Region only if resourced; Angola on a readiness-first track);
   2. adopt one youth band (18–35) and one women-led test across the grant facility, the RTFF and the M&E framework;
   3. confirm the grant-facility envelope and lot split (about 40% Lot 1 and 60% Lot 2 by value);
