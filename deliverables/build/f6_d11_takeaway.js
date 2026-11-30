@@ -32,7 +32,7 @@ const children = [
   H2("The landscape: finance is misaligned, not absent (F1-D4)"),
   P("Banks in all five Partner States are liquid and present in the hub towns, each Partner State has a development lender or public MSME financier, and four run national credit guarantee schemes. But the finance on offer is built for land collateral, steady monthly income and formal records, while most R-NBT MSMEs are micro or informal, operate on communal or concession land and earn most of their revenue in five peak months. Tourism takes about 4% of Namibia’s guarantee scheme reach and under 10% of Zimbabwe’s."),
   H2("Where each Partner State can start (F1-D4)"),
-  P("Zambia (4.1) and Zimbabwe (3.9) are ready to pilot; Botswana (3.4) and Namibia (3.2) are ready with adjustments; Angola (1.4) needs readiness work first. Output 1.2 is therefore proposed to work through two delivery cores, Hwange–Victoria Falls–Livingstone and Okavango–Maun, with Namibia’s Zambezi Region as a third area if resourced and Angola on a readiness-first track. In Botswana, the RTFF’s Chobe–Maun corridor has been decided."),
+  P("Zambia (4.1) and Zimbabwe (3.9) are ready to pilot; Botswana (3.4) and Namibia (3.2) are ready with adjustments; Angola (1.4) needs readiness work first. Output 1.2 is therefore proposed to work through two delivery cores, Hwange–Victoria Falls–Livingstone and Okavango–Maun, with Namibia’s Zambezi Region as a third area if resourced and Angola on a readiness-first track. In Botswana, the proposal to include Chobe (Kasane) in the RTFF pilot as a market for products from Maun–Chobe is for the KAZA Secretariat to decide, with GIZ support."),
   ...fig("fig2_readiness_bal.png", "Partner State readiness to pilot an MSME finance mechanism, with the institutions to build on", 600),
   H2("Barriers and readiness (F2-D5, F3-D6)"),
   P("Five barriers block access: collateral, since most enterprises operate on communal or concession land; seasonality, with most revenue in five peak months; informality and capacity; lenders’ perception of risk; and power imbalances in supply chains, such as unwritten orders and late payment. A buyer arrangement raises the chance of obtaining finance from 8% to 28%. Most enterprises are at readiness Tiers 0–1, so gaps in records, compliance and management are part of the finance gap: grants and coaching come before debt for them, and finance first for buyer-linked Tier 2 suppliers."),
@@ -58,7 +58,7 @@ const children = [
   ...table("Public institutions and their roles", ["Partner", "Examples", "Role"], [2300, 3500, 3946], [
     ["State business support organisations", "SMEDCO with ZIDA (Zimbabwe); ZDA and CEEC (Zambia); LEA with CEDA (Botswana); NIPDB (Namibia); INAPEM (Angola)", "Lead the platforms with associations, apply the readiness diagnostic and manage the grants, separately from lending; CEDA, CEEC and SMEDCO also lend to grant graduates"],
     ["National tourism authorities", "ZTA (Zimbabwe); BTO (Botswana)", "License and grade operators, certify practice and link MSMEs to markets; simpler licensing for micro operators eases access to finance"],
-    ["District councils", "Chobe District Council; Zimbabwe’s rural district councils", "Support micro enterprises locally through trading licences, market space and outreach to wards and villages"],
+    ["District councils", "Chobe District Council; Livingstone City Council; Zimbabwe’s rural district councils", "Support micro enterprises locally through trading licences, market space and outreach to wards and villages"],
   ]),
   H2("Risk-sharing: the figure term sheets need"),
   P("First-loss cover of **10–15% of portfolio losses** (20% for women- and youth-led or first-cycle portfolios) would sit beneath national guarantee cover. On EUR 0.5–1.5 million of new lending per area pilot, this is about **EUR 75,000–225,000 per pilot**, tapering from 15% to zero over three seasons; guarantee fees (2–5%) would be covered in the first cycle. The target is at least **EUR 1 of finance for every euro** of grant and first loss."),
@@ -90,10 +90,10 @@ const children = [
   H1("6. Partners to sustain the RTFF beyond the pilot"),
   P("The RTFF and the other mechanisms will outlast the project only if they have institutional homes, capital after the pilot and partners that keep originating, financing and verifying borrowers. None of this needs a new institution; F6-D9 Annex D lists eighteen possible partners."),
   ...table("Strategic partners", ["Kind of partner", "Partners", "What they bring"], [2300, 3800, 3646], [
-    ["Anchoring and long-term capital", "KAZA Conservation Trust Fund (Sustainable Finance Coalition, KAZA Secretariat, WWF-US); TUI Care Foundation; KAZA Secretariat", "A home for the RTFF after 2028–2029; the TUI Care Foundation carries it until then"],
+    ["Anchoring and long-term capital", "KAZA Conservation Trust Fund (Sustainable Finance Coalition, KAZA Secretariat, WWF-US); TUI Care Foundation; KAZA Secretariat", "A home for the RTFF after 2028–2029, with alternative homes explored in parallel; the TUI Care Foundation carries it until then"],
     ["Funders active in KAZA", "EU; Germany (GIZ, KfW, International Climate Initiative); GEF and World Bank; OKACOM CORB Fund; AfDB and African Guarantee Fund", "One layer each: readiness grants, first loss, counter-guarantees or recapitalisation"],
     ["National channels", "Development banks and guarantee schemes; banks such as FNB, Stanbic and ZANACO", "Graduation route for RTFF borrowers; in-country monitoring and recovery"],
-    ["Pipeline and verification", "Anchors and their foundations; ITC; WWF and OKACOM programmes; SADC-DFRC; verifiers such as GreenLoop", "Borrower nomination, grants that de-risk loans, one referral register, milestone verification"],
+    ["Pipeline and verification", "Anchors and their foundations; ITC; WWF KAZA Bankable Nature Solutions; OKACOM programmes; SADC-DFRC; verifiers such as GreenLoop", "Borrower nomination, grants and de-risking capital, one referral register, milestone verification"],
   ]),
   P("Sequence: co-learning agreements and one referral register in 2027; co-financing for season two; the RTFF’s host and national channels agreed with the KAZA Secretariat by Q4 2028, before Gate 2."),
 
@@ -107,15 +107,15 @@ const children = [
     ["4", "First loss and guarantee fees", "Allow 10–15% first loss (20% for women- and youth-led) and first-cycle guarantee fees under Activity 1.2.3", ""],
     ["5", "Term-sheet talks and gates", "Mandate talks with shortlisted lenders, guarantors and two anchors per area; endorse the Gate 1, RTFF future and Gate 2 criteria", ""],
   ], { h: 520 }),
-  P("**Not for decision:** the RTFF’s Chobe–Maun corridor in Botswana (already decided) and the project extension to mid-2029 (a decision for GIZ and the funders)."),
+  P("**Not for decision:** the proposal to include Chobe (Kasane) in the RTFF pilot as a market for Maun–Chobe products (for the KAZA Secretariat, with GIZ support) and the project extension to mid-2029 (a decision for GIZ and the funders)."),
 
   // 8. Next steps
   H1("8. What happens next: the first 100 days"),
   ...table("First 100 days after handover", ["Days", "Actions"], [1600, 8146], [
     ["1–14: take over", "Handover meeting and action log; TUI Care Foundation, GIZ and SIGMA agree RTFF entry criteria and indicators; SADC-DFRC position followed up"],
-    ["15–30: validate", "F6-D9 revised after validation; Committee sitting prepared; OKACOM overlap and ITC’s Maun coverage confirmed"],
-    ["31–60: decide and open talks", "Committee decisions recorded and sent to partners; term-sheet talks with shortlisted partners; GIZ commissions the readiness diagnostic, supply MOU template, intake baseline and grant manual"],
-    ["61–100: prepare season one", "First platform sessions in PA1 and PA2; grant-manager procurement and the Lot 1 call; RTFF referral protocol; intake baselines started; co-learning with the KAZA Conservation Trust Fund"],
+    ["15–30: validate", "RTFF pilot plan details confirmed by GIZ and the TUI Care Foundation; Committee sitting prepared; OKACOM overlap and ITC’s Maun coverage confirmed"],
+    ["31–60: decide and open talks", "Committee decisions recorded and sent to partners; selection criteria, term sheets and social contracts under development by GIZ and the TUI Care Foundation; GIZ commissions the readiness diagnostic, supply MOU template, intake baseline and grant manual"],
+    ["61–100: prepare season one", "First platform sessions in PA1 and PA2, led by the Lead Partner BSOs with GIZ; grant-manager procurement and the Lot 1 call; RTFF referral protocol; intake baselines started; co-learning with the KAZA Conservation Trust Fund"],
   ], { plainFirst: true }),
 
   // Annex

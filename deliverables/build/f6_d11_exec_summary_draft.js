@@ -21,7 +21,7 @@ const children = [
   ...B([
     "**State business support organisations** (SMEDCO with ZIDA, ZDA and CEEC, LEA with CEDA, NIPDB, INAPEM) lead the platforms, apply the readiness diagnostic and manage the grants, separately from lending; CEDA, CEEC and SMEDCO also lend.",
     "**National tourism authorities**, such as ZTA (Zimbabwe) and BTO (Botswana), license and grade operators, certify practice and link MSMEs to markets; simpler licensing for micro operators eases access to finance.",
-    "**District councils** such as the Chobe District Council and Zimbabwe’s rural district councils support micro enterprises with trading licences, market space and local outreach.",
+    "**District councils** such as the Chobe District Council, Livingstone City Council and Zimbabwe’s rural district councils support micro enterprises with trading licences, market space and local outreach.",
   ]),
   H3("Decisions sought"),
   ...table(null, ["#", "Decision", "Recommendation"], [450, 3300, 5996], [
@@ -31,7 +31,7 @@ const children = [
     ["4", "First loss and guarantee fees", "10–15% first loss (20% for women and youth); first-cycle guarantee fees"],
     ["5", "Term-sheet talks and gates", "Mandate talks with lenders, guarantors and anchors; endorse gate criteria"],
   ]),
-  P("**Not for decision today:** the RTFF’s Chobe–Maun corridor (already decided) and the extension to mid-2029 (for GIZ and the funders)."),
+  P("**Not for decision today:** the Chobe (Kasane) proposal (for the KAZA Secretariat) and the extension to mid-2029 (for GIZ and the funders)."),
   P("**Next steps:** decision record within five working days; term-sheet talks and tools within 60 days; first platform sessions in the low season (F6-D12)."),
 ];
 

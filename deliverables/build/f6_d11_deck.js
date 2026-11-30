@@ -64,7 +64,7 @@ DEC.forEach((d, i) => {
   circle(s, 0.7, y + 0.05, 0.48, HEX.terra, i + 1, 15);
   T(s, d, { x: 1.35, y, w: 5.95, h: 0.58, fontSize: 15.5, valign: "middle" });
 });
-T(s, "Not for decision today: Chobe–Maun corridor (decided); extension to mid-2029 (GIZ)", { x: 0.6, y: 6.8 - 0.05, w: 6.8, h: 0.35, fontSize: 12, italic: true, color: "4A4A4A" });
+T(s, "Not for decision today: Chobe (Kasane) proposal (KAZA Secretariat); extension (GIZ internal)", { x: 0.6, y: 6.8 - 0.05, w: 6.8, h: 0.35, fontSize: 12, italic: true, color: "4A4A4A" });
 // agenda column
 T(s, "How the sitting runs", { x: 8.0, y: 1.3, w: 4.7, h: 0.4, fontSize: 17, bold: true, color: C.text2, fontFace: "Cambria" });
 const ag = [
@@ -84,13 +84,13 @@ ag.forEach(([m, t, sl, col]) => {
 });
 s.addNotes(
 `What the Committee is asked to do today (3 minutes).
-- Open with the decisions so that members listen for the evidence behind each. The five decisions are those the F6-D9 synthesis lists as needed now, less two: the RTFF route in Botswana, where the Chobe–Maun corridor has already been decided; and the project extension to mid-2029, which is a decision for GIZ and the funders outside this assignment; each has a decision sheet in the printed pack (background, options, recommendation, implications, evidence and next steps).
+- Open with the decisions so that members listen for the evidence behind each. The five decisions are those the F6-D9 synthesis lists as needed now, less two: the proposal to include Chobe (Kasane) in the RTFF pilot as a market through which products from Maun–Chobe are channelled, which the KAZA Secretariat decides with GIZ support; and the project extension to mid-2029, which is a decision for GIZ and the funders outside this assignment; each has a decision sheet in the printed pack (background, options, recommendation, implications, evidence and next steps).
   1. Confirm the intervention areas for Output 1.2: the programme now plans two priority areas, while Output 1.2 foresees three.
   2. Adopt one youth band (18–35) and one women-led test (majority ownership or decision-making) across the grant facility, the RTFF and the M&E framework.
   3. Confirm the grant-facility envelope and the split between Lot 1 and Lot 2.
   4. Confirm whether first-loss cover and guarantee fees can sit under Activity 1.2.3.
   5. Mandate term-sheet talks with the shortlisted partners and endorse the decision-gate criteria.
-- Items for noting, which do not need a decision today: the Chobe–Maun corridor, already decided; the project extension to mid-2029, sought outside this assignment; validation status of the reports; RTFF selection criteria, pipeline and indicators; the strategic partnerships proposed to sustain the RTFF and other mechanisms; and the handover (F6-D12).
+- Items for noting, which do not need a decision today: the Chobe (Kasane) proposal, for the KAZA Secretariat with GIZ support; the project extension to mid-2029, sought outside this assignment; validation status of the reports; RTFF selection criteria, pipeline and indicators; the strategic partnerships proposed to sustain the RTFF and other mechanisms; and the handover (F6-D12).
 - Proposed timing: about 70 minutes. The evidence and the proposal are kept to 30 minutes so that most of the time goes to the decisions. If time is short, the Chair may take Decisions 1, 2 and 5 first, which are the most time-critical (agreements must be signed by May 2027).`);
 
 // ---------------- 3. How we will decide ----------------
@@ -274,7 +274,7 @@ s.addChart(pres.charts.BAR, [{ name: "Readiness", labels: ["Zambia", "Zimbabwe",
 });
 const areas = [
   ["PA1 Hwange–Victoria Falls–Livingstone", "Delivery core · Zambia and Zimbabwe", "Strong RTFF cohort 1 candidate; ECGC, FNB Zambia, ZANACO", HEX.green],
-  ["PA2 Okavango Delta–Maun", "Delivery core · Botswana · Chobe–Maun corridor decided", "CEDA, NDB and BOSRIA as national lenders and guarantor", HEX.gold],
+  ["PA2 Okavango Delta–Maun", "Delivery core · Botswana · Chobe (Kasane) market proposed", "CEDA, NDB and BOSRIA as national lenders and guarantor", HEX.gold],
   ["Namibia's Zambezi Region", "Third area only if resourced", "NASRIA women and youth tier with DBN, about 2027–28", HEX.brown],
   ["Angola", "Readiness first", "Lot 1 grants, technical assistance and group savings", HEX.terra],
 ];
@@ -288,7 +288,7 @@ s.addNotes(
 `Where each Partner State can start (3 minutes). See F6-D9 Sections 2.3, 3.3, 4.8 and 7.2.
 - The readiness scores (0–5) combine the depth of finance institutions, guarantee schemes, the regulatory environment and tourism demand. Zambia (4.1) and Zimbabwe (3.9) are ready to pilot; Botswana (3.4) and Namibia (3.2) are ready with adjustments; Angola (1.4) needs readiness work first.
 - The programme plans coaching for about 150 MSMEs across two priority areas, while Output 1.2 foresees three intervention areas. The recommendation (Decision 1) is two delivery cores, Hwange–Victoria Falls–Livingstone (PA1) and the Okavango Delta–Maun (PA2); Namibia's Zambezi Region as a third area only if resourced, building on the NASRIA women and youth guarantee tier with DBN; and Angola on a readiness-first track.
-- The RTFF treats the Victoria Falls–Livingstone corridor as the strong cohort 1 candidate. In Botswana, the Chobe–Maun corridor has already been decided, so it is not before the Committee today. CEDA, NDB and BOSRIA remain the national lenders and guarantor for term-sheet talks in PA2 (Decision 5).`);
+- The RTFF treats the Victoria Falls–Livingstone corridor as the strong cohort 1 candidate. In Botswana, the proposal to include Chobe (Kasane) in the RTFF pilot as a market through which products from Maun–Chobe are channelled, which the KAZA Secretariat decides with GIZ support; it is not before the Committee today. CEDA, NDB and BOSRIA remain the national lenders and guarantor for term-sheet talks in PA2 (Decision 5).`);
 
 // ---------------- 8. Framework ----------------
 sec("What we propose");
@@ -463,7 +463,7 @@ box(s, { x: 0.6, y: 1.22, w: 3.6, h: 0.4, fill: "F3E3DC", line: HEX.terra, radiu
   ["Anchoring and long-term capital", HEX.forest, ["KAZA Conservation Trust Fund: the RTFF as a programme account after 2028–2029", "TUI Care Foundation carries the RTFF until it is anchored", "KAZA Secretariat: regional layer; RTFF future by Q4 2028"]],
   ["Funders active in KAZA", HEX.gold, ["EU: R-NBT, Green Growth for KAZA, ITC programme", "Germany: GIZ, KfW, International Climate Initiative", "GEF and World Bank; OKACOM CORB Fund; AfDB and AGF"]],
   ["National channels", HEX.green, ["Development banks: NDB, CEDA, DBN, CEEC, SMEDCO, BDA", "Guarantee schemes: ECGC, NASRIA and BOSRIA, ZCGS, FGC", "Banks such as FNB, Stanbic, ZANACO for graduation"]],
-  ["Pipeline and verification", HEX.terra, ["Anchors and their foundations back borrowers", "ITC grants de-risk RTFF loans; SADC-DFRC pipeline", "Verifiers such as GreenLoop: baselines and milestones"]],
+  ["Pipeline and verification", HEX.terra, ["Anchors and their foundations back borrowers", "ITC grants and WWF Bankable Nature Solutions de-risk loans", "SADC-DFRC pipeline; verifiers such as GreenLoop"]],
 ].forEach(([h, col, items], i) => {
   const x = 0.6 + (i % 2) * 6.15, y = 1.8 + Math.floor(i / 2) * 2.12;
   s.addShape(S.ROUNDED_RECTANGLE, { x, y, w: 5.95, h: 1.98, rectRadius: 0.08, fill: { color: C.background2 }, line: { color: col, width: 1.75 } });
@@ -482,7 +482,7 @@ s.addNotes(
 - Funders active in KAZA can each fund one layer (readiness grants, first loss and loss reserves, counter-guarantees, recapitalisation): the EU; Germany through GIZ, KfW and the International Climate Initiative, whose 2027 call could support a joint RTFF–CTF concept; the GEF and World Bank; OKACOM's CORB Fund; the AfDB and the African Guarantee Fund. Joint KAZA–OKACOM proposals to donors could include the RTFF's recapitalisation.
 - National channels are the graduation route for RTFF borrowers and the in-country partners for monitoring and recovery; SADC-DFRC has suggested aggregating KAZA MSMEs into a regional pipeline large enough to interest other DFIs. ITC's planned grants (about EUR 2 million, some 142 grants) can de-risk RTFF loans; verifiers such as GreenLoop provide baselines and milestone verification.
 - Sequence: co-learning agreements and a shared referral register in 2027 (starting now with a light letter of intent on joint learning between the RTFF pilot and the Conservation Trust Fund design, with the TUI Care Foundation in the conversation); co-financing for season two; and a decision with the KAZA Secretariat on the RTFF's host and national channels by Q4 2028, before Gate 2.
-- Ask of the Committee: note the partnerships and endorse the start of co-learning in 2027.`);
+- The Trust Fund is not the only possible home: alternatives (a KAZA Secretariat vehicle, one lead country managing the facility for the others, or testing in one market first) should be explored in parallel. WWF KAZA Bankable Nature Solutions adds a green pipeline and de-risking capital, with wholesale green funding through banks. GIZ has raised with the EU Delegation one joint space for EU-funded projects in KAZA (WWF, ITC, R-NBT).\n- Ask of the Committee: note the partnerships and endorse the start of co-learning in 2027.`);
 
 // ---------------- 13–14. Decision cards ----------------
 const dcard = (s, x, y, w, h, n, title, rec, alt, why) => {
@@ -512,8 +512,8 @@ s = content("Decisions 1–3: where, for whom and with what grants");
   [2, "Youth band and women-led test", "18–35 and a majority ownership or decision-making test across grants, the RTFF and M&E", "Each instrument keeps its own definition, mapped in reporting", "Must be fixed before cohort 1 selection"],
   [3, "Grant envelope and lot split", "About 40% of value to Lot 1 and 60% to Lot 2; 60–70% to cohort 1 chains", "A different split set by GIZ against the envelope", "First Lot 1 window in the 2027 low season"],
 ].forEach(([n, t, r, a, w], i) => dcard(s, 0.6 + (i % 2) * 6.15, 1.35 + Math.floor(i / 2) * 2.78, 5.95, 2.62, n, t, r, a, w));
-infoCard(s, "Already decided: not for decision today", [
-  "RTFF in Botswana: the Chobe–Maun corridor has been decided",
+infoCard(s, "Not for decision today", [
+  "RTFF pilot: proposal to channel Maun–Chobe products through Chobe (Kasane) as a market; the KAZA Secretariat decides, with GIZ support",
   "PA2 works with CEDA, NDB and BOSRIA as national lenders and guarantor; term-sheet talks under Decision 5",
 ]);
 s.addNotes(
@@ -521,7 +521,7 @@ s.addNotes(
 Decision 1, intervention areas. Background: Output 1.2 refers to three intervention areas; the programme now plans coaching for about 150 MSMEs across two priority areas. Options: A, two delivery cores only; B (recommended), PA1 and PA2 as delivery cores, Namibia's Zambezi Region as a third area only if resourced, Angola on a readiness-first track (Lot 1 grants, technical assistance and group savings); C, three full areas from the start. Implication: keeps the commitment to three areas open without spreading resources thin. Evidence: F6-D9 Sections 2.3, 3.3 and 4.8.
 Decision 2, youth band and women-led test. Background: the programme uses 18–35; the RTFF 18–30; national bands run from 15 to 45; NASRIA reports youth as 40 or under. Inconsistent definitions would make the target of at least 60% to women- or youth-led enterprises impossible to compare. Recommended: 18–35 and a majority ownership or decision-making test across all instruments, recording the exact year of birth so results can be re-cut to national bands. The TUI Care Foundation would align RTFF milestones before cohort 1 selection. Evidence: F6-D9 Section 6.1.
 Decision 3, grant-facility envelope and lot split. Background: the two lots in the Output 1.2 design are kept; the budget envelope was not available to the study. Recommended: about 40% of value to Lot 1 and 60% to Lot 2; 60–70% to cohort 1 chains, 15–20% to crafts and conservation, 10–20% to second-wave chains and the phased pathway; Lot 2 sized so that 30–60 grantees can enter the Activity 1.2.3 pilots. Grant managers must be contracted by April 2027. Evidence: F6-D9 Section 5.2 and Table 14.
-Already decided, for noting: the RTFF route in Botswana. The Chobe–Maun corridor has been decided, so it is not before the Committee today. In PA2, CEDA, NDB and BOSRIA remain the national lenders and guarantor for term-sheet talks (Decision 5).`);
+Not for decision today: The proposal to include Chobe (Kasane) in the RTFF pilot as a market through which products from Maun–Chobe are channelled, which the KAZA Secretariat decides with GIZ support; it is not before the Committee. In PA2, CEDA, NDB and BOSRIA remain the national lenders and guarantor for term-sheet talks (Decision 5).`);
 
 s = content("Decisions 4–5: risk-sharing and partners");
 [
@@ -533,8 +533,8 @@ infoCard(s, "Outside this assignment, for noting", [
   "The roadmap assumes it, so that a second low season is observed before the final review",
 ], 0.6);
 infoCard(s, "For noting", [
-  "Validation status: F6-D9 validated in F6-D10; Macro Diagnostic under KAZA Secretariat review",
-  "RTFF selection criteria, pipeline split and indicators: TUI Care Foundation, GIZ and SIGMA",
+  "All deliverables submitted; F1-D4 reviewed by the KAZA Secretariat; validation and approval by GIZ and the KAZA Secretariat",
+  "RTFF pilot plan, selection criteria and indicators: TUI Care Foundation, GIZ and SIGMA",
   "Strategic partners: start co-learning with the KAZA Conservation Trust Fund in 2027",
   "Handover: readiness pack and first 100 days (F6-D12)",
 ]);
@@ -549,25 +549,25 @@ sec("Next steps");
 s = content("After the decisions: the first 100 days");
 const ph = [
   ["Days 1–14", "Take over", HEX.sage, ["Handover meeting; action log agreed", "TUI, GIZ and SIGMA: RTFF entry criteria and indicators", "Follow up SADC-DFRC's position"]],
-  ["Days 15–30", "Validate", HEX.olive, ["F6-D9 revised after validation", "Committee sitting prepared with these decision sheets", "OKACOM overlap and ITC's Maun coverage confirmed"]],
-  ["Days 31–60", "Decide and open talks", HEX.terra, ["Committee decisions recorded and sent to partners", "Term-sheet talks with shortlisted partners", "GIZ commissions the readiness diagnostic, supply MOU template, intake baseline and grant manual"]],
-  ["Days 61–100", "Prepare season one", HEX.forest, ["First platform sessions in PA1 and PA2", "Grant-manager procurement; Lot 1 call drafted", "RTFF referral protocol; intake baselines started"]],
+  ["Days 15–30", "Validate", HEX.olive, ["Pilot plan details confirmed (GIZ, TUI Care Foundation)", "Committee sitting prepared with these decision sheets", "OKACOM overlap and ITC's Maun coverage confirmed"]],
+  ["Days 31–60", "Decide and open talks", HEX.terra, ["Committee decisions recorded and sent to partners", "Selection criteria, term sheets and social contracts underway (GIZ, TUI Care Foundation)", "GIZ commissions the readiness diagnostic, supply MOU template, intake baseline and grant manual"]],
+  ["Days 61–100", "Prepare season one", HEX.forest, ["First platform sessions in PA1 and PA2 (Lead Partner BSOs, GIZ)", "Grant-manager procurement; Lot 1 call drafted", "RTFF referral protocol; intake baselines started"]],
 ];
 ph.forEach(([d, h, col, items], i) => {
   const x = 0.6 + i * 3.06;
   s.addShape(S.CHEVRON, { x, y: 1.4, w: 3.1, h: 0.8, fill: { color: col }, line: { color: C.background1, width: 1 } });
   T(s, [{ text: d, options: { bold: true, fontSize: 14, breakLine: true } }, { text: h, options: { fontSize: 12 } }], { x: x + 0.35, y: 1.4, w: 2.4, h: 0.8, color: C.background1, align: "center", valign: "middle" });
   s.addShape(S.ROUNDED_RECTANGLE, { x, y: 2.4, w: 2.9, h: 3.6, rectRadius: 0.08, fill: { color: C.background2 }, line: { color: col, width: i === 2 ? 2.25 : 1.25 } });
-  T(s, bullets(items, { space: 12 }), { x: x + 0.18, y: 2.6, w: 2.6, h: 2.9, fontSize: 15, valign: "top" });
+  T(s, bullets(items, { space: 8 }), { x: x + 0.18, y: 2.55, w: 2.6, h: 2.95, fontSize: 13.5, valign: "top" });
 });
 box(s, { x: 0.6 + 2 * 3.06 + 0.55, y: 5.55, w: 1.8, h: 0.36, fill: HEX.terra, text: "This sitting", size: 12, bold: true, color: C.background1, radius: 0.18 });
 T(s, "Days counted from the handover meeting (F6-D12). Owners are proposals for GIZ to confirm.", { x: 0.6, y: 6.45, w: 12.1, h: 0.35, fontSize: 11.5, italic: true, color: "6B6B6B" });
 s.addNotes(
 `After the decisions: the first 100 days (3 minutes). Aligned with the F6-D12 readiness pack, which counts days from the handover meeting and assumes the second roundtable and the Committee meet within the first two months. Today's sitting falls in days 31–60.
 - Days 1–14, take over: handover meeting, files transferred and action log agreed; a TUI Care Foundation, GIZ and SIGMA meeting on minimum entry criteria and screening, the pipeline split (funding only, or capacity building plus funding) and key indicators; follow-up of SADC-DFRC's position; KAZA Secretariat feedback incorporated.
-- Days 15–30, validate: second roundtable validation (F6-D10) and F6-D9 revised with a change log; the Committee sitting prepared with these decision sheets; OKACOM overlap and ITC's Maun coverage confirmed.
-- Days 31–60, decide and open talks: Committee decisions recorded and communicated to partners; term-sheet talks with ECGC and SMEDCO, FNB Zambia and ZANACO, CEDA, NDB and BOSRIA, NASRIA and DBN, and two anchors per area; readiness diagnostic, supply MOU template, intake baseline and grant manual commissioned.
-- Days 61–100, prepare season one: first platform sessions in PA1 and PA2 in the low season and the supplier directory published; grant-manager procurement launched, competition package and Lot 1 call drafted; RTFF referral and co-financing protocol agreed; intake baselines started; commitments log reviewed monthly.
+- Days 15–30, validate: confirmation of the RTFF pilot plan details by GIZ and the TUI Care Foundation; the Committee sitting prepared with these decision sheets; OKACOM overlap and ITC's Maun coverage confirmed.
+- Days 31–60, decide and open talks: Committee decisions recorded and communicated to partners; selection criteria, term sheets and social contracts under development by GIZ and the TUI Care Foundation; readiness diagnostic, supply MOU template, intake baseline and grant manual commissioned.
+- Days 61–100, prepare season one: first platform sessions in PA1 and PA2 in the low season, led by the Lead Partner BSOs with GIZ, and the supplier directory published; grant-manager procurement launched, competition package and Lot 1 call drafted; RTFF referral and co-financing protocol agreed; intake baselines started; commitments log reviewed monthly.
 - Owners are proposals for GIZ to confirm.`);
 
 // ---------------- 16. Decision record ----------------

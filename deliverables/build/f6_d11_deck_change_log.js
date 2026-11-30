@@ -67,6 +67,7 @@ const children = [
     ["10", "11", "“Also tracked” line added (outputs, outcomes and impact, including the share obtaining finance and days for anchors to pay); title “What we measure, and what it decides”", "Restores finance measures dropped in revision 8"],
     ["11", "15", "“Diagnostic, MOU template and baseline commissioned” changed to “GIZ commissions the readiness diagnostic, supply MOU template, intake baseline and grant manual”", "Clearer; matches the F6-D12 action"],
     ["12", "1", "Cover title “From diagnosis to decisions” changed to “From evidence to decisions: financing R-NBT MSMEs in KAZA”; subtitle “Summary of Output 1.2 recommendations, presented with the Macro and Micro Diagnostics and the Roundtables, for decision by the Oversight Committee”", "Matches the evidence framing of slide 4 and the terms of reference wording"],
+    ["13", "2, 7, 12–15", "Aligned with the final F6-D12 readiness pack: Chobe (Kasane) shown as a proposal for the KAZA Secretariat to decide, with GIZ support, not as a decision taken (superseding revision 1); extension marked GIZ internal; WWF Bankable Nature Solutions added to the partners; RTFF pilot plan and deliverable status in the items for noting; first 100 days updated (pilot plan details, selection criteria, term sheets and social contracts, Lead Partner BSOs with GIZ)", "Consistency with F6-D12"],
   ]),
 
   H1("5. Decisions: earlier and current numbering"),
@@ -87,7 +88,7 @@ const children = [
     "**Carried across once the decks were final (27 November 2026):** the F6-D11 summary pack now has the deck’s cover title, a one-page executive summary, the public institutions table, the measurement-to-decision links and tracked results (Table 7), budget implications and consultation rows on each decision sheet, and a list of acronyms; F6-D10 slide 14 is retitled “Roles and partners to sustain the RTFF beyond the pilot”; and the F6-D10 guide item C1 and validation sheet use “Measurement drives finance”.",
     "**F6-D10 slide 12** carries the measurement slide titled “Measurement drives finance”, without the “Also tracked” line, as agreed; the version with that line is available as a stand-alone file.",
     "**Slide 15 footnote** still reads “Owners are proposals for GIZ to confirm”, although the slide shows no owners (they are in F6-D12).",
-    "**Chobe–Maun corridor:** the deck states that it has been decided, but not by whom or when.",
+    "**Chobe (Kasane):** now shown as a proposal, not a decision, in line with F6-D12; F6-D9 still describes the Chobe–Maun corridor as decided and should be aligned.",
   ]),
   SRC("Sources: F6-D11 deck, earlier version (November 2026) and current version (27 November 2026); F6-D9 Consolidated Synthesis Report, draft of 26 November 2026, and its change log."),
 ];

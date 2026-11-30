@@ -34,7 +34,7 @@ const children = [
     ["4", "First loss and guarantee fees under Activity 1.2.3", "Allow 10–15% first loss (20% for women- and youth-led) and first-cycle guarantee fees"],
     ["5", "Term-sheet talks and decision gates", "Mandate talks with shortlisted partners; endorse the gate criteria"],
   ]),
-  P("Two items are not among the decisions and are listed for noting in Section 8: the RTFF route in Botswana, where the Chobe–Maun corridor has already been decided; and the project extension to mid-2029, which is a decision for GIZ and the funders outside this assignment."),
+  P("Two items are not among the decisions and are listed for noting in Section 8: the proposal to include Chobe (Kasane) in the RTFF pilot as a market through which products from Maun–Chobe are channelled, which the KAZA Secretariat decides with GIZ support; and the project extension to mid-2029, which is a decision for GIZ and the funders outside this assignment."),
 
   H1("2. How the sitting will run"),
   P("The sitting is held in person and takes about 70 minutes. The evidence and the proposal are kept to about 30 minutes so that most of the time goes to the decisions (Table 2). If time is short, the Chair may take Decisions 1, 2 and 5 first, as they are the most time-critical."),
@@ -96,7 +96,7 @@ const children = [
   ...table("Public institutions and their roles", ["Partner", "Examples", "Role"], [2300, 3500, 3946], [
     ["State business support organisations", "SMEDCO with ZIDA (Zimbabwe); ZDA and CEEC (Zambia); LEA with CEDA (Botswana); NIPDB (Namibia); INAPEM (Angola)", "Lead the platforms with associations, apply the readiness diagnostic and manage the grants, separately from lending; CEDA, CEEC and SMEDCO also lend to grant graduates"],
     ["National tourism authorities", "ZTA (Zimbabwe); BTO (Botswana)", "License and grade operators, certify practice and link MSMEs to markets; simpler licensing for micro operators eases access to finance"],
-    ["District councils", "Chobe District Council; Zimbabwe’s rural district councils", "Support micro enterprises locally through trading licences, market space and outreach to wards and villages"],
+    ["District councils", "Chobe District Council; Livingstone City Council; Zimbabwe’s rural district councils", "Support micro enterprises locally through trading licences, market space and outreach to wards and villages"],
   ]),
 
   H1("5. How it will be delivered, measured and sustained"),
@@ -126,10 +126,10 @@ const children = [
   ]),
   P("The RTFF and the other mechanisms will outlast the project only if they have institutional homes, capital after the pilot and partners that keep originating, financing and verifying borrowers. F6-D9 Section 7.6 and Annex D propose four kinds of strategic partnership, none of which needs a new institution (Table 10). They should be formalised in sequence: co-learning agreements and a shared referral register in 2027; co-financing for season two; and a decision with the KAZA Secretariat on the RTFF’s host and national channels by Q4 2028, before Gate 2. The Committee is asked to note them and endorse the start of co-learning (Section 8)."),
   ...table("Strategic partnerships to sustain the RTFF and other mechanisms", ["Kind of partnership", "Partners", "What they bring"], [2300, 3900, 3546], [
-    ["Anchoring and long-term capital", "KAZA Conservation Trust Fund (Sustainable Finance Coalition, KAZA Secretariat, WWF-US); TUI Care Foundation", "A home for the RTFF after 2028–2029; the TUI Care Foundation carries it until then"],
+    ["Anchoring and long-term capital", "KAZA Conservation Trust Fund (Sustainable Finance Coalition, KAZA Secretariat, WWF-US); TUI Care Foundation", "A home for the RTFF after 2028–2029, with alternative homes explored in parallel; the TUI Care Foundation carries it until then"],
     ["Co-financing from funders active in KAZA", "EU; Germany (GIZ, KfW, International Climate Initiative); GEF and World Bank; OKACOM CORB Fund; AfDB and African Guarantee Fund", "One layer each: readiness grants, first loss and loss reserves, counter-guarantees or recapitalisation"],
     ["National channels", "NDB, CEDA, DBN, CEEC, SMEDCO, BDA; ECGC, NASRIA and BOSRIA, ZCGS, FGC; banks such as FNB, Stanbic, ZANACO", "Graduation route for RTFF borrowers; in-country monitoring and recovery"],
-    ["Pipeline, verification and coordination", "Anchors and their foundations; ITC; WWF and OKACOM programmes; SADC-DFRC; verifiers such as GreenLoop", "Borrower nomination, grants that de-risk loans, one referral register, a regional DFI pipeline, milestone verification"],
+    ["Pipeline, verification and coordination", "Anchors and their foundations; ITC; WWF KAZA Bankable Nature Solutions; OKACOM programmes; SADC-DFRC; verifiers such as GreenLoop; EU Delegation", "Borrower nomination, grants and de-risking capital, wholesale green funding through banks, one referral register, a regional DFI pipeline, milestone verification, one joint space for EU-funded projects"],
   ]),
 
   pageBreak(),
@@ -205,10 +205,10 @@ const children = [
 
   H1("8. Items for noting"),
   ...B([
-    "**RTFF route in Botswana: already decided.** The Chobe–Maun corridor has been decided, so the RTFF route in Botswana is not before the Committee. In PA2, CEDA, NDB and BOSRIA remain the national lenders and guarantor for term-sheet talks (Decision 5).",
+    "**Chobe (Kasane) in the RTFF pilot: a proposal.** The proposal is to include Chobe (Kasane) as a market through which products from Maun–Chobe are channelled. It is not yet decided and is not before the Committee; the KAZA Secretariat decides, with GIZ support. In PA2, CEDA, NDB and BOSRIA remain the national lenders and guarantor for term-sheet talks (Decision 5).",
     "**Project extension to mid-2029: outside this assignment.** The roadmap assumes the extension so that low-season repayment is observed twice before the final review; without it, the second low season falls after December 2028. The request is a decision for GIZ and the funders.",
-    "**Validation status.** F6-D9 was presented for validation to GIZ and regional partners, including SADC FANR and the KAZA Secretariat (F6-D10); comments are reflected in a change log. The Macro Diagnostic is under review by the KAZA Secretariat before it goes to member states, so member-state comments may come back as a second round.",
-    "**RTFF selection criteria, pipeline and indicators.** The TUI Care Foundation's only stated minimum is a formally registered business; GIZ produces the pipeline. A joint TUI Care Foundation, GIZ and SIGMA meeting is to settle selection criteria, the split between enterprises needing funding only and those needing capacity building plus funding, and key indicators for the project and the RTFF, separating outputs from impact with a youth and gender lens.",
+    "**Status of deliverables.** All deliverables have been submitted, and F1-D4 has been reviewed by the KAZA Secretariat; implementation depends on validation and approval by GIZ and the KAZA Secretariat. The Macro Diagnostic is under review by the KAZA Secretariat before it goes to member states, so member-state comments may come back as a second round.",
+    "**RTFF pilot plan, selection criteria and indicators.** A pilot plan is to be developed with the TUI Care Foundation as pilot design partner. The TUI Care Foundation's only stated minimum is a formally registered business; GIZ produces the pipeline. A joint TUI Care Foundation, GIZ and SIGMA meeting is to settle selection criteria, the split between enterprises needing funding only and those needing capacity building plus funding, and key indicators for the project and the RTFF, separating outputs from impact with a youth and gender lens.",
     "**Strategic partnerships (for endorsement).** The partnerships in Section 5 and F6-D9 Section 7.6 and Annex D: start co-learning between the RTFF pilot and the KAZA Conservation Trust Fund design in 2027, with a light letter of intent and the TUI Care Foundation in the conversation; prepare co-financing for season two with funders active in KAZA; follow up SADC-DFRC’s official position, OKACOM (an estimated 40% of active communities overlap with KAZA; CORB Fund under the existing MoU) and ITC’s Green Value Chain programme in Botswana (division of labour in Maun).",
     "**Handover.** The readiness pack and handover documentation (F6-D12) set out what GIZ and partners take forward, the documents and templates handed over and the roles after handover.",
   ]),
