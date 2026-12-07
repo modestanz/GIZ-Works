@@ -1,0 +1,144 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='760' viewBox='0 0 1600 760'>
+<rect width='1600' height='760' fill='#ffffff'/>
+<text x='24' y='40' font-family='Liberation Serif, Times New Roman, serif' font-size='26' font-weight='bold' fill='#191919'>Evidence streams: when they were collected and which chapters they informed</text>
+<rect x='24' y='62' width='16' height='16' rx='3' fill='#257de0'/><text x='48' y='76' font-family='Liberation Serif, Times New Roman, serif' font-size='19' fill='#191919'>Documents and published sources (A–B3)</text>
+<rect x='424' y='62' width='16' height='16' rx='3' fill='#f47230'/><text x='448' y='76' font-family='Liberation Serif, Times New Roman, serif' font-size='19' fill='#191919'>Primary data: survey, interviews and roundtables (C–F)</text>
+<text x='24' y='138' font-family='Liberation Serif, Times New Roman, serif' font-size='18' font-weight='bold' fill='#666666'>STREAM AND SCALE</text>
+<text x='600' y='138' font-family='Liberation Serif, Times New Roman, serif' font-size='18' font-weight='bold' fill='#666666'>PERIOD OF COLLECTION, 2026</text>
+<text x='1140' y='138' font-family='Liberation Serif, Times New Roman, serif' font-size='18' font-weight='bold' fill='#666666'>REPORT CHAPTERS INFORMED</text>
+<line x1='600.0' y1='154' x2='600.0' y2='670' stroke='#e3e3e3' stroke-width='1'/>
+<text x='650.7' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>Jul</text>
+<line x1='701.3' y1='154' x2='701.3' y2='670' stroke='#e3e3e3' stroke-width='1'/>
+<text x='752.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>Aug</text>
+<line x1='802.6' y1='154' x2='802.6' y2='670' stroke='#e3e3e3' stroke-width='1'/>
+<text x='851.6' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>Sep</text>
+<line x1='900.7' y1='154' x2='900.7' y2='670' stroke='#e3e3e3' stroke-width='1'/>
+<text x='951.3' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>Oct</text>
+<line x1='1002.0' y1='154' x2='1002.0' y2='670' stroke='#e3e3e3' stroke-width='1'/>
+<text x='1051.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>Nov</text>
+<line x1='1100' y1='154' x2='1100' y2='670' stroke='#e3e3e3' stroke-width='1'/>
+<text x='1162.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>1</text>
+<text x='1206.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>2</text>
+<text x='1250.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>3</text>
+<text x='1294.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>4</text>
+<text x='1338.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>5</text>
+<text x='1382.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>6</text>
+<text x='1426.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>7</text>
+<text x='1470.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>8</text>
+<text x='1514.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>9</text>
+<text x='1558.0' y='160' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666' text-anchor='middle'>10</text>
+<rect x='16' y='170.0' width='1568' height='60' fill='#f6f6f6'/>
+<text x='24' y='195.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>A</tspan>  Desk review of published sources</text>
+<text x='24' y='219.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>About 90 references in the report</text>
+<rect x='600.0' y='192.0' width='496.7' height='16' rx='4' fill='#257de0'/>
+<circle cx='1162.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1206.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1250.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1294.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1338.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1382.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1426.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1470.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1514.0' cy='200.0' r='9' fill='#257de0'/>
+<circle cx='1558.0' cy='200.0' r='9' fill='#257de0'/>
+<text x='24' y='259.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>B1</tspan>  Programme documents</text>
+<text x='24' y='283.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Macro Diagnostic library of 124 sources</text>
+<rect x='600.0' y='256.0' width='398.7' height='16' rx='4' fill='#257de0'/>
+<circle cx='1162.0' cy='264.0' r='9' fill='#257de0'/>
+<circle cx='1206.0' cy='264.0' r='3' fill='#c8c8c8'/>
+<circle cx='1250.0' cy='264.0' r='3' fill='#c8c8c8'/>
+<circle cx='1294.0' cy='264.0' r='3' fill='#c8c8c8'/>
+<circle cx='1338.0' cy='264.0' r='3' fill='#c8c8c8'/>
+<circle cx='1382.0' cy='264.0' r='3' fill='#c8c8c8'/>
+<circle cx='1426.0' cy='264.0' r='3' fill='#c8c8c8'/>
+<circle cx='1470.0' cy='264.0' r='9' fill='#257de0'/>
+<circle cx='1514.0' cy='264.0' r='9' fill='#257de0'/>
+<circle cx='1558.0' cy='264.0' r='9' fill='#257de0'/>
+<rect x='16' y='298.0' width='1568' height='60' fill='#f6f6f6'/>
+<text x='24' y='323.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>B2</tspan>  Official sources provided by GIZ</text>
+<text x='24' y='347.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>20 files (17 distinct documents)</text>
+<text x='606' y='334.0' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-style='italic' fill='#666666'>Documents dated 2011–2026; drawn on throughout</text>
+<circle cx='1162.0' cy='328.0' r='9' fill='#257de0'/>
+<circle cx='1206.0' cy='328.0' r='9' fill='#257de0'/>
+<circle cx='1250.0' cy='328.0' r='3' fill='#c8c8c8'/>
+<circle cx='1294.0' cy='328.0' r='9' fill='#257de0'/>
+<circle cx='1338.0' cy='328.0' r='3' fill='#c8c8c8'/>
+<circle cx='1382.0' cy='328.0' r='3' fill='#c8c8c8'/>
+<circle cx='1426.0' cy='328.0' r='3' fill='#c8c8c8'/>
+<circle cx='1470.0' cy='328.0' r='9' fill='#257de0'/>
+<circle cx='1514.0' cy='328.0' r='9' fill='#257de0'/>
+<circle cx='1558.0' cy='328.0' r='9' fill='#257de0'/>
+<text x='24' y='387.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>B3</tspan>  KAZA-specific public documents</text>
+<text x='24' y='411.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>11 documents</text>
+<text x='606' y='398.0' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-style='italic' fill='#666666'>Documents dated 1994–2026; drawn on throughout</text>
+<circle cx='1162.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1206.0' cy='392.0' r='9' fill='#257de0'/>
+<circle cx='1250.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1294.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1338.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1382.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1426.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1470.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<circle cx='1514.0' cy='392.0' r='9' fill='#257de0'/>
+<circle cx='1558.0' cy='392.0' r='3' fill='#c8c8c8'/>
+<rect x='16' y='426.0' width='1568' height='60' fill='#f6f6f6'/>
+<text x='24' y='451.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>C</tspan>  Macro Diagnostic MSME survey</text>
+<text x='24' y='475.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>106 valid responses (6 Oct 2026 export)</text>
+<rect x='701.3' y='448.0' width='215.7' height='16' rx='4' fill='#f47230'/>
+<circle cx='1162.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1206.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1250.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1294.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1338.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1382.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1426.0' cy='456.0' r='3' fill='#c8c8c8'/>
+<circle cx='1470.0' cy='456.0' r='9' fill='#f47230'/>
+<circle cx='1514.0' cy='456.0' r='9' fill='#f47230'/>
+<circle cx='1558.0' cy='456.0' r='9' fill='#f47230'/>
+<text x='24' y='515.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>D</tspan>  Interviews for this analysis</text>
+<text x='24' y='539.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>21 minuted interviews with 18 organisations</text>
+<rect x='707.8' y='512.0' width='388.9' height='16' rx='4' fill='#f47230'/>
+<circle cx='1162.0' cy='520.0' r='3' fill='#c8c8c8'/>
+<circle cx='1206.0' cy='520.0' r='3' fill='#c8c8c8'/>
+<circle cx='1250.0' cy='520.0' r='9' fill='#f47230'/>
+<circle cx='1294.0' cy='520.0' r='9' fill='#f47230'/>
+<circle cx='1338.0' cy='520.0' r='9' fill='#f47230'/>
+<circle cx='1382.0' cy='520.0' r='9' fill='#f47230'/>
+<circle cx='1426.0' cy='520.0' r='9' fill='#f47230'/>
+<circle cx='1470.0' cy='520.0' r='3' fill='#c8c8c8'/>
+<circle cx='1514.0' cy='520.0' r='9' fill='#f47230'/>
+<circle cx='1558.0' cy='520.0' r='9' fill='#f47230'/>
+<rect x='16' y='554.0' width='1568' height='60' fill='#f6f6f6'/>
+<text x='24' y='579.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>E</tspan>  Macro Diagnostic interviews</text>
+<text x='24' y='603.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>66 engagements (4 finance-relevant ones not in D)</text>
+<rect x='600.0' y='576.0' width='398.7' height='16' rx='4' fill='#f47230'/>
+<circle cx='1162.0' cy='584.0' r='3' fill='#c8c8c8'/>
+<circle cx='1206.0' cy='584.0' r='3' fill='#c8c8c8'/>
+<circle cx='1250.0' cy='584.0' r='9' fill='#f47230'/>
+<circle cx='1294.0' cy='584.0' r='9' fill='#f47230'/>
+<circle cx='1338.0' cy='584.0' r='9' fill='#f47230'/>
+<circle cx='1382.0' cy='584.0' r='9' fill='#f47230'/>
+<circle cx='1426.0' cy='584.0' r='9' fill='#f47230'/>
+<circle cx='1470.0' cy='584.0' r='3' fill='#c8c8c8'/>
+<circle cx='1514.0' cy='584.0' r='9' fill='#f47230'/>
+<circle cx='1558.0' cy='584.0' r='9' fill='#f47230'/>
+<text x='24' y='643.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>F</tspan>  Roundtable engagements</text>
+<text x='24' y='667.0' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>113 participants (Sep); 36 questionnaires, 9 group sheets and 3 MSME interviews (Nov)</text>
+<circle cx='874.5' cy='650.0' r='8' fill='#f47230' stroke='#ffffff' stroke-width='2'/>
+<text x='874.5' y='636.0' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666' text-anchor='middle'>Regional Roundtable, Maun (22–24 Sep)</text>
+<rect x='1024.4' y='642.0' width='20.5' height='16' rx='8' fill='#f47230' stroke='#ffffff' stroke-width='2'/>
+<text x='1096' y='676.0' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666' text-anchor='end'>Mini roundtables: Victoria Falls (10 Nov), Maun (12 Nov)</text>
+<circle cx='1162.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1206.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1250.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1294.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1338.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1382.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1426.0' cy='648.0' r='3' fill='#c8c8c8'/>
+<circle cx='1470.0' cy='648.0' r='9' fill='#f47230'/>
+<circle cx='1514.0' cy='648.0' r='9' fill='#f47230'/>
+<circle cx='1558.0' cy='648.0' r='9' fill='#f47230'/>
+<text x='24' y='702' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Scale is printed rather than drawn because the streams are counted in different units (references, documents, responses, interviews, participants).</text>
+<text x='24' y='726' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapters: 1 Introduction · 2 Regional context · 3–7 Country chapters · 8 Communities next to protected areas · 9 Synthesis · 10 Recommendations.</text>
+<text x='24' y='750' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Source: F1-D4 Methodology and Evidence Base, Table B (version 5, with tracked updates of December 2026).</text>
+</svg>
