@@ -291,6 +291,12 @@ if len(sys.argv) > 2:
     ip.append(ins); cap.addnext(ip)
     note_tpl = find_p("Records: F5-D8 interview minutes")
     new_para_after(ip, note_tpl, "Figure B summarises Table B. Each card gives a stream’s headline number in its own unit, so the numbers are not comparable with one another; each line shows an analytical step the stream informed, with equal weight. Every step draws on several streams, and the synthesis (Chapter 9) draws on all eight.")
+    body_tpl = find_p("The analysis combines six evidence streams.")
+    docp = new_para_after(tB, body_tpl, "The documentary evidence (streams A to B3 in Figure B) combined a desk review of around 90 published references (July–November 2026), which informs every chapter; documents collected from institutions and regulators, which confirmed product terms, eligibility rules and regulatory positions and captured regional instruments that could support or de-risk lending to tourism MSMEs; and 17 programme and official documents provided by GIZ, some internal or in draft, which framed the analysis, including the programme objectives, KAZA governance and the RTFF design.")
+    sp = docp.find(W + "pPr").find(W + "spacing")
+    if sp is None:
+        sp = etree.Element(W + "spacing"); docp.find(W + "pPr").insert(0, sp)
+    sp.set(W + "before", "160")
     p11 = find_p("The analysis combines six evidence streams.")
     append(p11, " Figure B summarises the streams and the analytical steps they informed.")
 
