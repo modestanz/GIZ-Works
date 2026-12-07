@@ -261,7 +261,7 @@ if len(sys.argv) > 2:
     A = "http://schemas.openxmlformats.org/drawingml/2006/main"
     PIC = "http://schemas.openxmlformats.org/drawingml/2006/picture"
     R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
-    cx = 9906 * 635; cy = int(cx * 1000 / 1600)
+    cx = 9906 * 635; cy = int(cx * 975 / 1600)
     def E(ns, tag, parent=None, **at):
         e = etree.SubElement(parent, "{%s}%s" % (ns, tag)) if parent is not None else etree.Element("{%s}%s" % (ns, tag))
         for k, v in at.items(): e.set(k, str(v))

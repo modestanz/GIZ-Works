@@ -1,38 +1,38 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1000' viewBox='0 0 1600 1000'>
-<rect width='1600' height='1000' fill='#ffffff'/>
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='975' viewBox='0 0 1600 975'>
+<rect width='1600' height='975' fill='#ffffff'/>
 <text x='50' y='44' font-family='Liberation Serif, Times New Roman, serif' font-size='26' font-weight='bold' fill='#191919'>The evidence base and how it feeds the analysis</text>
 <rect x='50' y='64' width='16' height='16' rx='3' fill='#257de0'/><text x='74' y='78' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>Documents and published sources</text>
 <rect x='380' y='64' width='16' height='16' rx='3' fill='#f47230'/><text x='404' y='78' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>Primary data</text>
 <text x='50' y='126' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>EVIDENCE STREAM AND SCALE (EACH IN ITS OWN UNIT)</text>
 <text x='1030' y='126' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>ANALYTICAL STEP AND REPORT CHAPTERS</text>
-<path d='M570,182.0 C810,182.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,182.0 C810,182.0 790,515 1030,515' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,182.0 C810,182.0 790,665 1030,665' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,182.0 C810,182.0 790,815 1030,815' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,182.0 C810,182.0 790,365 1030,365' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,182.0 C810,182.0 790,515 1030,515' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,278.0 C810,278.0 790,815 1030,815' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,278.0 C810,278.0 790,665 1030,665' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,182.0 C810,182.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,278.0 C810,278.0 790,515 1030,515' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,278.0 C810,278.0 790,665 1030,665' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,278.0 C810,278.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,374.0 C810,374.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,278.0 C810,278.0 790,815 1030,815' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,374.0 C810,374.0 790,515 1030,515' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,374.0 C810,374.0 790,665 1030,665' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,374.0 C810,374.0 790,815 1030,815' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,374.0 C810,374.0 790,365 1030,365' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,374.0 C810,374.0 790,515 1030,515' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,470.0 C810,470.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,374.0 C810,374.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,470.0 C810,470.0 790,665 1030,665' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,566.0 C810,566.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,566.0 C810,566.0 790,665 1030,665' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,470.0 C810,470.0 790,215 1030,215' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,566.0 C810,566.0 790,515 1030,515' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,662.0 C810,662.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,662.0 C810,662.0 790,365 1030,365' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,566.0 C810,566.0 790,665 1030,665' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,566.0 C810,566.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,662.0 C810,662.0 790,665 1030,665' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,758.0 C810,758.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,758.0 C810,758.0 790,365 1030,365' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,662.0 C810,662.0 790,365 1030,365' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,662.0 C810,662.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,758.0 C810,758.0 790,665 1030,665' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,854.0 C810,854.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
-<path d='M570,854.0 C810,854.0 790,665 1030,665' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,758.0 C810,758.0 790,365 1030,365' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,758.0 C810,758.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
 <path d='M570,854.0 C810,854.0 790,515 1030,515' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,854.0 C810,854.0 790,665 1030,665' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M570,854.0 C810,854.0 790,815 1030,815' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
 <rect x='50' y='140.0' width='520' height='84' rx='8' fill='#f6f6f6'/><rect x='50' y='140.0' width='6' height='84' fill='#257de0'/>
 <text x='72' y='172.0' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>A</tspan>  Desk review</text>
 <text x='72' y='206.0' font-family='Liberation Serif, Times New Roman, serif' font-size='17' fill='#666666'>published references</text>
@@ -98,6 +98,5 @@
 <text x='1050' y='850' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapter 10 · informed by 7 of 8 streams</text>
 <circle cx='1030' cy='815' r='5' fill='#666666'/>
 <text x='50' y='928' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Numbers are counted in different units and are not comparable with one another. Each line shows that a stream informed a step (from the chapters listed in Table B);</text>
-<text x='50' y='950' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>lines have equal weight and do not show how much evidence a stream contributed. F also includes 9 group sheets and 3 individual MSME interviews (November 2026).</text>
-<text x='50' y='978' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Source: F1-D4 Methodology and Evidence Base, Tables A and B (version 5, with tracked updates of December 2026).</text>
+<text x='50' y='950' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>lines have equal weight and do not show how much evidence a stream contributed.</text>
 </svg>

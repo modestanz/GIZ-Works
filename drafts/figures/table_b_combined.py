@@ -24,7 +24,7 @@ steps = [("ctx", "Context and framing", "Chapters 1–2"),
          ("s6", "Step 6: mechanisms and next steps", "Chapter 10")]
 used = {"A": {"ctx", "s13", "s4", "s5", "s6"}, "B1": {"ctx", "s4", "s5", "s6"}, "B2": {"ctx", "s13", "s4", "s5", "s6"}, "B3": {"ctx", "s5"},
         "C": {"s4", "s5", "s6"}, "D": {"s13", "s5", "s6"}, "E": {"s13", "s5", "s6"}, "F": {"s4", "s5", "s6"}}
-W, H = 1600, 1000
+W, H = 1600, 975
 LX, LW, RX, RW = 50, 520, 1030, 520
 sy0, srh, ch = 140, 96, 84          # stream card rows
 ty0, trh = 170, 150                 # step rows
@@ -60,8 +60,7 @@ for k, name, chp in steps:
     s.append(f"<circle cx='{RX}' cy='{y}' r='5' fill='{TXT2}'/>")
 yb = sy0 + srh * len(streams) + 20
 s.append(f"<text x='{LX}' y='{yb}' {F} font-size='16' fill='{TXT2}'>Numbers are counted in different units and are not comparable with one another. Each line shows that a stream informed a step (from the chapters listed in Table B);</text>")
-s.append(f"<text x='{LX}' y='{yb+22}' {F} font-size='16' fill='{TXT2}'>lines have equal weight and do not show how much evidence a stream contributed. F also includes 9 group sheets and 3 individual MSME interviews (November 2026).</text>")
-s.append(f"<text x='{LX}' y='{yb+50}' {F} font-size='16' fill='{TXT2}'>Source: F1-D4 Methodology and Evidence Base, Tables A and B (version 5, with tracked updates of December 2026).</text>")
+s.append(f"<text x='{LX}' y='{yb+22}' {F} font-size='16' fill='{TXT2}'>lines have equal weight and do not show how much evidence a stream contributed.</text>")
 s.append("</svg>")
 open(out, "w", encoding="utf-8").write("\n".join(s))
 print("ok")
