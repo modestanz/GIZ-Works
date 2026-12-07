@@ -1,0 +1,64 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='640' viewBox='0 0 1600 640'>
+<rect width='1600' height='640' fill='#ffffff'/>
+<text x='40' y='44' font-family='Liberation Serif, Times New Roman, serif' font-size='26' font-weight='bold' fill='#191919'>The evidence base in numbers</text>
+<text x='40' y='76' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#666666'>Each figure is counted in its own unit, so tiles are not comparable with one another.</text>
+<rect x='40' y='100' width='6' height='230' fill='#257de0'/>
+<text x='58' y='120' font-family='Liberation Serif, Times New Roman, serif' font-size='18' font-weight='bold' fill='#666666'>DOCUMENTS AND PUBLISHED SOURCES</text>
+<rect x='58' y='134' width='360' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='58' y='134' width='360' height='5' rx='2' fill='#257de0'/>
+<text x='76' y='170' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream A</text>
+<text x='76' y='226' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>~90</text>
+<text x='76' y='254' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>published references</text>
+<text x='76' y='280' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>Desk review, Jul–Nov 2026</text>
+<rect x='442' y='134' width='360' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='442' y='134' width='360' height='5' rx='2' fill='#257de0'/>
+<text x='460' y='170' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream B1</text>
+<text x='460' y='226' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>124</text>
+<text x='460' y='254' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>sources in the Macro Diagnostic library</text>
+<text x='460' y='280' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>Programme documents</text>
+<rect x='826' y='134' width='360' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='826' y='134' width='360' height='5' rx='2' fill='#257de0'/>
+<text x='844' y='170' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream B2</text>
+<text x='844' y='226' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>17</text>
+<text x='844' y='254' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>official documents from GIZ</text>
+<text x='844' y='280' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>20 files, dated 2011–2026</text>
+<rect x='1210' y='134' width='360' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='1210' y='134' width='360' height='5' rx='2' fill='#257de0'/>
+<text x='1228' y='170' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream B3</text>
+<text x='1228' y='226' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>11</text>
+<text x='1228' y='254' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>KAZA-specific public documents</text>
+<text x='1228' y='280' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>Dated 1994–2026</text>
+<rect x='40' y='350' width='6' height='230' fill='#f47230'/>
+<text x='58' y='370' font-family='Liberation Serif, Times New Roman, serif' font-size='18' font-weight='bold' fill='#666666'>PRIMARY DATA: SURVEY, INTERVIEWS AND ROUNDTABLES</text>
+<rect x='58' y='384' width='278' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='58' y='384' width='278' height='5' rx='2' fill='#f47230'/>
+<text x='76' y='420' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream C</text>
+<text x='76' y='476' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>106</text>
+<text x='76' y='504' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>MSME survey responses</text>
+<text x='76' y='530' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>Aug–Oct 2026 (6 Oct export)</text>
+<rect x='360' y='384' width='278' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='360' y='384' width='278' height='5' rx='2' fill='#f47230'/>
+<text x='378' y='420' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream D</text>
+<text x='378' y='476' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>21</text>
+<text x='378' y='504' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>minuted interviews</text>
+<text x='378' y='530' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>with 18 organisations, Aug–Nov 2026</text>
+<rect x='662' y='384' width='278' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='662' y='384' width='278' height='5' rx='2' fill='#f47230'/>
+<text x='680' y='420' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream E</text>
+<text x='680' y='476' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>66</text>
+<text x='680' y='504' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>Macro Diagnostic engagements</text>
+<text x='680' y='530' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>4 finance-relevant ones not in D</text>
+<rect x='964' y='384' width='278' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='964' y='384' width='278' height='5' rx='2' fill='#f47230'/>
+<text x='982' y='420' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream F</text>
+<text x='982' y='476' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>113</text>
+<text x='982' y='504' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>Regional Roundtable participants</text>
+<text x='982' y='530' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>Maun, 22–24 Sep 2026</text>
+<rect x='1266' y='384' width='278' height='166' rx='8' fill='#f6f6f6'/>
+<rect x='1266' y='384' width='278' height='5' rx='2' fill='#f47230'/>
+<text x='1284' y='420' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>Stream F</text>
+<text x='1284' y='476' font-family='Liberation Serif, Times New Roman, serif' font-size='52' font-weight='bold' fill='#191919'>36</text>
+<text x='1284' y='504' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>mini roundtable questionnaires</text>
+<text x='1284' y='530' font-family='Liberation Serif, Times New Roman, serif' font-size='15' fill='#666666'>+ 9 group sheets; 3 interviews (Nov)</text>
+<text x='40' y='620' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Source: F1-D4 Methodology and Evidence Base, Table B (version 5, with tracked updates of December 2026).</text>
+</svg>

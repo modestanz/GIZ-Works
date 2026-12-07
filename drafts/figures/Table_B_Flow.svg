@@ -1,0 +1,77 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='820' viewBox='0 0 1600 820'>
+<rect width='1600' height='820' fill='#ffffff'/>
+<text x='60' y='44' font-family='Liberation Serif, Times New Roman, serif' font-size='26' font-weight='bold' fill='#191919'>How the evidence streams feed the analysis</text>
+<rect x='60' y='64' width='16' height='16' rx='3' fill='#257de0'/><text x='84' y='78' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>Documents and published sources</text>
+<rect x='390' y='64' width='16' height='16' rx='3' fill='#f47230'/><text x='414' y='78' font-family='Liberation Serif, Times New Roman, serif' font-size='18' fill='#191919'>Primary data</text>
+<text x='60' y='116' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>EVIDENCE STREAM</text>
+<text x='1000' y='116' font-family='Liberation Serif, Times New Roman, serif' font-size='17' font-weight='bold' fill='#666666'>ANALYTICAL STEP AND REPORT CHAPTERS</text>
+<path d='M440,158 C700,158 740,670 1000,670' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,158 C700,158 740,190 1000,190' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,158 C700,158 740,310 1000,310' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,158 C700,158 740,550 1000,550' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,158 C700,158 740,430 1000,430' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,234 C700,234 740,670 1000,670' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,234 C700,234 740,550 1000,550' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,234 C700,234 740,190 1000,190' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,234 C700,234 740,430 1000,430' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,310 C700,310 740,670 1000,670' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,310 C700,310 740,190 1000,190' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,310 C700,310 740,310 1000,310' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,310 C700,310 740,550 1000,550' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,310 C700,310 740,430 1000,430' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,386 C700,386 740,550 1000,550' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,386 C700,386 740,190 1000,190' fill='none' stroke='#257de0' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,462 C700,462 740,670 1000,670' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,462 C700,462 740,550 1000,550' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,462 C700,462 740,430 1000,430' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,538 C700,538 740,670 1000,670' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,538 C700,538 740,550 1000,550' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,538 C700,538 740,310 1000,310' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,614 C700,614 740,670 1000,670' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,614 C700,614 740,550 1000,550' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,614 C700,614 740,310 1000,310' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,690 C700,690 740,670 1000,670' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,690 C700,690 740,550 1000,550' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<path d='M440,690 C700,690 740,430 1000,430' fill='none' stroke='#f47230' stroke-opacity='0.45' stroke-width='2'/>
+<rect x='60' y='134' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='134' width='6' height='48' fill='#257de0'/>
+<text x='80' y='165' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>A</tspan>  Desk review</text>
+<circle cx='440' cy='158' r='5' fill='#257de0'/>
+<rect x='60' y='210' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='210' width='6' height='48' fill='#257de0'/>
+<text x='80' y='241' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>B1</tspan>  Programme documents</text>
+<circle cx='440' cy='234' r='5' fill='#257de0'/>
+<rect x='60' y='286' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='286' width='6' height='48' fill='#257de0'/>
+<text x='80' y='317' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>B2</tspan>  Official GIZ sources</text>
+<circle cx='440' cy='310' r='5' fill='#257de0'/>
+<rect x='60' y='362' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='362' width='6' height='48' fill='#257de0'/>
+<text x='80' y='393' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>B3</tspan>  KAZA public documents</text>
+<circle cx='440' cy='386' r='5' fill='#257de0'/>
+<rect x='60' y='438' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='438' width='6' height='48' fill='#f47230'/>
+<text x='80' y='469' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>C</tspan>  MSME survey</text>
+<circle cx='440' cy='462' r='5' fill='#f47230'/>
+<rect x='60' y='514' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='514' width='6' height='48' fill='#f47230'/>
+<text x='80' y='545' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>D</tspan>  Interviews (this analysis)</text>
+<circle cx='440' cy='538' r='5' fill='#f47230'/>
+<rect x='60' y='590' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='590' width='6' height='48' fill='#f47230'/>
+<text x='80' y='621' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>E</tspan>  Macro Diagnostic interviews</text>
+<circle cx='440' cy='614' r='5' fill='#f47230'/>
+<rect x='60' y='666' width='380' height='48' rx='6' fill='#f6f6f6'/><rect x='60' y='666' width='6' height='48' fill='#f47230'/>
+<text x='80' y='697' font-family='Liberation Serif, Times New Roman, serif' font-size='20' fill='#191919'><tspan font-weight='bold'>F</tspan>  Roundtables</text>
+<circle cx='440' cy='690' r='5' fill='#f47230'/>
+<rect x='1000' y='150' width='540' height='80' rx='6' fill='#f6f6f6'/>
+<text x='1020' y='182' font-family='Liberation Serif, Times New Roman, serif' font-size='19' font-weight='bold' fill='#191919'>Context and framing</text>
+<text x='1020' y='210' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapters 1–2 · informed by 4 of 8 streams</text>
+<rect x='1000' y='270' width='540' height='80' rx='6' fill='#f6f6f6'/>
+<text x='1020' y='302' font-family='Liberation Serif, Times New Roman, serif' font-size='19' font-weight='bold' fill='#191919'>Steps 1–3: map the landscape; rate products and institutions</text>
+<text x='1020' y='330' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapters 3–7 · informed by 4 of 8 streams</text>
+<rect x='1000' y='390' width='540' height='80' rx='6' fill='#f6f6f6'/>
+<text x='1020' y='422' font-family='Liberation Serif, Times New Roman, serif' font-size='19' font-weight='bold' fill='#191919'>Step 4: community and informal finance</text>
+<text x='1020' y='450' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapter 8 · informed by 5 of 8 streams</text>
+<rect x='1000' y='510' width='540' height='80' rx='6' fill='#f6f6f6'/>
+<text x='1020' y='542' font-family='Liberation Serif, Times New Roman, serif' font-size='19' font-weight='bold' fill='#191919'>Step 5: synthesis and readiness score</text>
+<text x='1020' y='570' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapter 9 · informed by 8 of 8 streams</text>
+<rect x='1000' y='630' width='540' height='80' rx='6' fill='#f6f6f6'/>
+<text x='1020' y='662' font-family='Liberation Serif, Times New Roman, serif' font-size='19' font-weight='bold' fill='#191919'>Step 6: mechanisms and next steps</text>
+<text x='1020' y='690' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Chapter 10 · informed by 7 of 8 streams</text>
+<text x='60' y='772' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Each line shows that a stream informed a step (from the chapters listed in Table B). Lines have equal weight: they do not show how much evidence a stream contributed.</text>
+<text x='60' y='796' font-family='Liberation Serif, Times New Roman, serif' font-size='16' fill='#666666'>Source: F1-D4 Methodology and Evidence Base, Tables A and B (version 5, with tracked updates of December 2026).</text>
+</svg>
