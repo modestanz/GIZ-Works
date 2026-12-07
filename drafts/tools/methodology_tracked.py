@@ -238,5 +238,61 @@ p90 = find_p("Nyirenda, M. (2026d)")
 p90e = new_para_after(p90, p90, "Nyirenda, M. (2026e) MSME interview notes, Maun mini roundtable (12 November 2026), and North West District Council interview notes. Unpublished. [confirm]")
 new_para_after(p90e, p90, "Nyirenda, M. (2026f) Maun and Victoria Falls Roundtables: Financial Findings from the Questionnaires, with the Maun and Victoria Falls questionnaire syntheses (1 December 2026). KAZA R-NBT Financial Landscape Analysis. Unpublished.")
 
+# --- Figure B after Table B (tracked insertion), if an image path is given
+if len(sys.argv) > 2:
+    import os, shutil
+    img = sys.argv[2]
+    os.makedirs(d + "/word/media", exist_ok=True)
+    shutil.copy(img, d + "/word/media/figure_b.png")
+    RNS = "http://schemas.openxmlformats.org/package/2006/relationships"
+    rels_path = d + "/word/_rels/document.xml.rels"
+    rels = etree.parse(rels_path); rr = rels.getroot()
+    rid = "rIdFigB"
+    if not any(x.get("Id") == rid for x in rr):
+        e = etree.SubElement(rr, "{%s}Relationship" % RNS); e.set("Id", rid)
+        e.set("Type", "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"); e.set("Target", "media/figure_b.png")
+        rels.write(rels_path, xml_declaration=True, encoding="UTF-8", standalone=True)
+    ct_path = d + "/[Content_Types].xml"
+    ct = etree.parse(ct_path); cr = ct.getroot(); CNS = "http://schemas.openxmlformats.org/package/2006/content-types"
+    if not any(x.get("Extension") == "png" for x in cr.findall("{%s}Default" % CNS)):
+        e = etree.Element("{%s}Default" % CNS); e.set("Extension", "png"); e.set("ContentType", "image/png"); cr.insert(0, e)
+        ct.write(ct_path, xml_declaration=True, encoding="UTF-8", standalone=True)
+    WP = "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+    A = "http://schemas.openxmlformats.org/drawingml/2006/main"
+    PIC = "http://schemas.openxmlformats.org/drawingml/2006/picture"
+    R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    cx = 9906 * 635; cy = int(cx * 1000 / 1600)
+    def E(ns, tag, parent=None, **at):
+        e = etree.SubElement(parent, "{%s}%s" % (ns, tag)) if parent is not None else etree.Element("{%s}%s" % (ns, tag))
+        for k, v in at.items(): e.set(k, str(v))
+        return e
+    tB_cap = find_p("Table B:")
+    tB = table_after("Table B:")
+    cap = etree.Element(W + "p"); ppr = copy.deepcopy(tB_cap.find(W + "pPr")); rp = ppr.find(W + "rPr")
+    if rp is None: rp = etree.SubElement(ppr, W + "rPr")
+    rp.insert(0, mark("ins")); cap.append(ppr)
+    caprpr = tB_cap.find(W + "r").find(W + "rPr")
+    ins = mark("ins"); ins.append(mkrun("Figure B: The evidence base and how it feeds the analysis", caprpr)); cap.append(ins)
+    tB.addnext(cap)
+    # image paragraph
+    ip = etree.Element(W + "p"); ipp = etree.SubElement(ip, W + "pPr"); etree.SubElement(ipp, W + "keepNext")
+    jc = etree.SubElement(ipp, W + "jc"); jc.set(W + "val", "center")
+    irp = etree.SubElement(ipp, W + "rPr"); irp.append(mark("ins"))
+    ins = mark("ins"); run = etree.SubElement(ins, W + "r"); drw = etree.SubElement(run, W + "drawing")
+    inl = E(WP, "inline", drw, distT=0, distB=0, distL=0, distR=0)
+    E(WP, "extent", inl, cx=cx, cy=cy); E(WP, "effectExtent", inl, l=0, t=0, r=0, b=0)
+    E(WP, "docPr", inl, id=901, name="Figure B", descr="Evidence streams A to F with their headline numbers, linked to the analytical steps and report chapters they informed")
+    gf = E(WP, "cNvGraphicFramePr", inl); E(A, "graphicFrameLocks", gf, noChangeAspect=1)
+    g = E(A, "graphic", inl); gd = E(A, "graphicData", g, uri=PIC); pic = E(PIC, "pic", gd)
+    nv = E(PIC, "nvPicPr", pic); E(PIC, "cNvPr", nv, id=0, name="figure_b.png"); E(PIC, "cNvPicPr", nv)
+    bf = E(PIC, "blipFill", pic); E(A, "blip", bf, **{"{%s}embed" % R: rid}); st = E(A, "stretch", bf); E(A, "fillRect", st)
+    sp = E(PIC, "spPr", pic); xf = E(A, "xfrm", sp); E(A, "off", xf, x=0, y=0); E(A, "ext", xf, cx=cx, cy=cy)
+    pg = E(A, "prstGeom", sp, prst="rect"); E(A, "avLst", pg)
+    ip.append(ins); cap.addnext(ip)
+    note_tpl = find_p("Records: F5-D8 interview minutes")
+    new_para_after(ip, note_tpl, "Figure B summarises Table B. Each card gives a stream’s headline number in its own unit, so the numbers are not comparable with one another; each line shows an analytical step the stream informed, with equal weight. Every step draws on several streams, and the synthesis (Chapter 9) draws on all eight.")
+    p11 = find_p("The analysis combines six evidence streams.")
+    append(p11, " Figure B summarises the streams and the analytical steps they informed.")
+
 tree.write(path, xml_declaration=True, encoding="UTF-8", standalone=True)
 print("tracked changes applied; last id", _id[0])
